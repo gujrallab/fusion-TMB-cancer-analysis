@@ -1,0 +1,296 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='648.00pt' height='504.00pt' viewBox='0 0 648.00 504.00'>
+<g class='svglite'>
+<defs>
+  <style type='text/css'><![CDATA[
+    .svglite line, .svglite polyline, .svglite polygon, .svglite path, .svglite rect, .svglite circle {
+      fill: none;
+      stroke: #000000;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-miterlimit: 10.00;
+    }
+    .svglite text {
+      white-space: pre;
+    }
+    .svglite g.glyphgroup path {
+      fill: inherit;
+      stroke: none;
+    }
+  ]]></style>
+</defs>
+<rect width='100%' height='100%' style='stroke: none; fill: #FFFFFF;'/>
+<defs>
+  <clipPath id='cpMC4wMHw2NDguMDB8MC4wMHw1MDQuMDA='>
+    <rect x='0.00' y='0.00' width='648.00' height='504.00' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpMC4wMHw2NDguMDB8MC4wMHw1MDQuMDA=)'>
+<rect x='0.00' y='-0.000000000000057' width='648.00' height='504.00' style='stroke-width: 1.16; stroke: #FFFFFF; fill: #FFFFFF;' />
+</g>
+<defs>
+  <clipPath id='cpNDYuNDF8NjQyLjAyfDI0Ljg0fDQ3MC4zMg=='>
+    <rect x='46.41' y='24.84' width='595.61' height='445.48' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpNDYuNDF8NjQyLjAyfDI0Ljg0fDQ3MC4zMg==)'>
+<rect x='46.41' y='24.84' width='595.61' height='445.48' style='stroke-width: 1.16; stroke: none; fill: #FFFFFF;' />
+<polyline points='46.41,398.31 642.02,398.31 ' style='stroke-width: 0.58; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='46.41,270.37 642.02,270.37 ' style='stroke-width: 0.58; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='46.41,142.42 642.02,142.42 ' style='stroke-width: 0.58; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='125.63,470.32 125.63,24.84 ' style='stroke-width: 0.58; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='260.72,470.32 260.72,24.84 ' style='stroke-width: 0.58; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='395.81,470.32 395.81,24.84 ' style='stroke-width: 0.58; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='530.90,470.32 530.90,24.84 ' style='stroke-width: 0.58; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='46.41,462.28 642.02,462.28 ' style='stroke-width: 1.16; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='46.41,334.34 642.02,334.34 ' style='stroke-width: 1.16; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='46.41,206.40 642.02,206.40 ' style='stroke-width: 1.16; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='46.41,78.45 642.02,78.45 ' style='stroke-width: 1.16; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='58.09,470.32 58.09,24.84 ' style='stroke-width: 1.16; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='193.18,470.32 193.18,24.84 ' style='stroke-width: 1.16; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='328.26,470.32 328.26,24.84 ' style='stroke-width: 1.16; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='463.35,470.32 463.35,24.84 ' style='stroke-width: 1.16; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='598.44,470.32 598.44,24.84 ' style='stroke-width: 1.16; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='73.48,88.79 80.34,92.13 87.19,95.47 94.04,98.80 100.90,102.14 107.75,105.48 114.61,108.81 121.46,112.15 128.31,115.48 135.17,118.82 142.02,122.16 148.88,125.49 155.73,128.83 162.58,132.17 169.44,135.50 176.29,138.84 183.15,142.18 190.00,145.51 196.85,148.85 203.71,152.18 210.56,155.52 217.42,158.86 224.27,162.19 231.12,165.53 237.98,168.87 244.83,172.20 251.69,175.54 258.54,178.88 265.39,182.21 272.25,185.55 279.10,188.88 285.96,192.22 292.81,195.56 299.66,198.89 306.52,202.23 313.37,205.57 320.23,208.90 327.08,212.24 333.93,215.58 340.79,218.91 347.64,222.25 354.50,225.58 361.35,228.92 368.20,232.26 375.06,235.59 381.91,238.93 388.77,242.27 395.62,245.60 402.47,248.94 409.33,252.28 416.18,255.61 423.04,258.95 429.89,262.28 436.74,265.62 443.60,268.96 450.45,272.29 457.31,275.63 464.16,278.97 471.01,282.30 477.87,285.64 484.72,288.98 491.58,292.31 498.43,295.65 505.28,298.98 512.14,302.32 518.99,305.66 525.85,308.99 532.70,312.33 539.55,315.67 546.41,319.00 553.26,322.34 560.12,325.67 566.97,329.01 573.82,332.35 580.68,335.68 587.53,339.02 594.39,342.36 601.24,345.69 608.10,349.03 614.95,352.37 ' style='stroke-width: 2.56; stroke-linecap: butt;' />
+<circle cx='365.92' cy='169.19' r='2.95' style='stroke-width: 0.77; stroke: none; fill: #FF7F0E; fill-opacity: 0.85;' />
+<circle cx='415.19' cy='223.53' r='2.95' style='stroke-width: 0.77; stroke: none; fill: #FF7F0E; fill-opacity: 0.85;' />
+<polygon points='266.67,134.91 270.64,141.79 262.70,141.79 ' style='stroke-width: 0.77; stroke: none; fill: #D62728; fill-opacity: 0.85;' />
+<circle cx='193.18' cy='45.09' r='2.95' style='stroke-width: 0.77; stroke: none; fill: #D62728; fill-opacity: 0.85;' />
+<polygon points='244.54,73.87 248.51,80.75 240.57,80.75 ' style='stroke-width: 0.77; stroke: none; fill: #D62728; fill-opacity: 0.85;' />
+<circle cx='246.93' cy='234.12' r='2.95' style='stroke-width: 0.77; stroke: none; fill: #D62728; fill-opacity: 0.85;' />
+<circle cx='333.86' cy='259.87' r='2.95' style='stroke-width: 0.77; stroke: none; fill: #FF7F0E; fill-opacity: 0.85;' />
+<circle cx='434.35' cy='194.02' r='2.95' style='stroke-width: 0.77; stroke: none; fill: #1F77B4; fill-opacity: 0.85;' />
+<circle cx='614.95' cy='271.72' r='2.95' style='stroke-width: 0.77; stroke: none; fill: #1F77B4; fill-opacity: 0.85;' />
+<circle cx='274.51' cy='287.73' r='2.95' style='stroke-width: 0.77; stroke: none; fill: #D62728; fill-opacity: 0.85;' />
+<circle cx='448.02' cy='233.38' r='2.95' style='stroke-width: 0.77; stroke: none; fill: #1F77B4; fill-opacity: 0.85;' />
+<polygon points='233.84,84.00 237.81,90.88 229.87,90.88 ' style='stroke-width: 0.77; stroke: none; fill: #D62728; fill-opacity: 0.85;' />
+<circle cx='420.29' cy='391.74' r='2.95' style='stroke-width: 0.77; stroke: none; fill: #FF7F0E; fill-opacity: 0.85;' />
+<circle cx='371.79' cy='269.67' r='2.95' style='stroke-width: 0.77; stroke: none; fill: #FF7F0E; fill-opacity: 0.85;' />
+<polygon points='160.26,112.50 166.16,112.50 166.16,106.60 160.26,106.60 ' style='stroke-width: 0.77; stroke: none; fill: #D62728; fill-opacity: 0.85;' />
+<circle cx='541.05' cy='354.96' r='2.95' style='stroke-width: 0.77; stroke: none; fill: #1F77B4; fill-opacity: 0.85;' />
+<circle cx='293.19' cy='288.20' r='2.95' style='stroke-width: 0.77; stroke: none; fill: #D62728; fill-opacity: 0.85;' />
+<circle cx='429.34' cy='321.58' r='2.95' style='stroke-width: 0.77; stroke: none; fill: #FF7F0E; fill-opacity: 0.85;' />
+<circle cx='525.21' cy='287.43' r='2.95' style='stroke-width: 0.77; stroke: none; fill: #1F77B4; fill-opacity: 0.85;' />
+<polygon points='106.95,173.43 110.92,180.30 102.98,180.30 ' style='stroke-width: 0.77; stroke: none; fill: #D62728; fill-opacity: 0.85;' />
+<circle cx='412.46' cy='258.38' r='2.95' style='stroke-width: 0.77; stroke: none; fill: #FF7F0E; fill-opacity: 0.85;' />
+<polygon points='98.75,68.31 102.72,75.18 94.79,75.18 ' style='stroke-width: 0.77; stroke: none; fill: #D62728; fill-opacity: 0.85;' />
+<circle cx='379.63' cy='364.17' r='2.95' style='stroke-width: 0.77; stroke: none; fill: #FF7F0E; fill-opacity: 0.85;' />
+<circle cx='333.86' cy='235.79' r='2.95' style='stroke-width: 0.77; stroke: none; fill: #FF7F0E; fill-opacity: 0.85;' />
+<polygon points='397.59,116.83 401.56,123.71 393.62,123.71 ' style='stroke-width: 0.77; stroke: none; fill: #FF7F0E; fill-opacity: 0.85;' />
+<polygon points='437.17,124.78 441.14,131.66 433.20,131.66 ' style='stroke-width: 0.77; stroke: none; fill: #1F77B4; fill-opacity: 0.85;' />
+<circle cx='382.02' cy='412.12' r='2.95' style='stroke-width: 0.77; stroke: none; fill: #FF7F0E; fill-opacity: 0.85;' />
+<polygon points='362.75,109.53 366.72,116.41 358.78,116.41 ' style='stroke-width: 0.77; stroke: none; fill: #FF7F0E; fill-opacity: 0.85;' />
+<circle cx='497.84' cy='316.85' r='2.95' style='stroke-width: 0.77; stroke: none; fill: #1F77B4; fill-opacity: 0.85;' />
+<polygon points='340.41,79.17 344.38,86.04 336.44,86.04 ' style='stroke-width: 0.77; stroke: none; fill: #FF7F0E; fill-opacity: 0.85;' />
+<polygon points='332.78,73.87 336.75,80.75 328.81,80.75 ' style='stroke-width: 0.77; stroke: none; fill: #FF7F0E; fill-opacity: 0.85;' />
+<circle cx='460.34' cy='258.22' r='2.95' style='stroke-width: 0.77; stroke: none; fill: #1F77B4; fill-opacity: 0.85;' />
+<circle cx='554.39' cy='275.54' r='2.95' style='stroke-width: 0.77; stroke: none; fill: #1F77B4; fill-opacity: 0.85;' />
+<polygon points='214.02,88.82 219.91,88.82 219.91,82.93 214.02,82.93 ' style='stroke-width: 0.77; stroke: none; fill: #D62728; fill-opacity: 0.85;' />
+<circle cx='328.85' cy='360.78' r='2.95' style='stroke-width: 0.77; stroke: none; fill: #FF7F0E; fill-opacity: 0.85;' />
+<circle cx='510.40' cy='286.57' r='2.95' style='stroke-width: 0.77; stroke: none; fill: #1F77B4; fill-opacity: 0.85;' />
+<circle cx='294.25' cy='274.69' r='2.95' style='stroke-width: 0.77; stroke: none; fill: #D62728; fill-opacity: 0.85;' />
+<circle cx='298.30' cy='194.41' r='2.95' style='stroke-width: 0.77; stroke: none; fill: #D62728; fill-opacity: 0.85;' />
+<circle cx='445.69' cy='311.40' r='2.95' style='stroke-width: 0.77; stroke: none; fill: #1F77B4; fill-opacity: 0.85;' />
+<circle cx='416.51' cy='372.39' r='2.95' style='stroke-width: 0.77; stroke: none; fill: #FF7F0E; fill-opacity: 0.85;' />
+<circle cx='401.76' cy='321.28' r='2.95' style='stroke-width: 0.77; stroke: none; fill: #FF7F0E; fill-opacity: 0.85;' />
+<circle cx='73.48' cy='75.98' r='2.95' style='stroke-width: 0.77; stroke: none; fill: #D62728; fill-opacity: 0.85;' />
+<circle cx='307.34' cy='133.35' r='2.95' style='stroke-width: 0.77; stroke: none; fill: #D62728; fill-opacity: 0.85;' />
+<circle cx='472.56' cy='352.65' r='2.95' style='stroke-width: 0.77; stroke: none; fill: #1F77B4; fill-opacity: 0.85;' />
+<circle cx='264.97' cy='238.61' r='2.95' style='stroke-width: 0.77; stroke: none; fill: #D62728; fill-opacity: 0.85;' />
+<polygon points='139.42,73.87 143.39,80.75 135.45,80.75 ' style='stroke-width: 0.77; stroke: none; fill: #D62728; fill-opacity: 0.85;' />
+<circle cx='465.65' cy='193.06' r='2.95' style='stroke-width: 0.77; stroke: none; fill: #1F77B4; fill-opacity: 0.85;' />
+<circle cx='482.67' cy='354.71' r='2.95' style='stroke-width: 0.77; stroke: none; fill: #1F77B4; fill-opacity: 0.85;' />
+<polygon points='312.23,119.92 318.12,119.92 318.12,114.02 312.23,114.02 ' style='stroke-width: 0.77; stroke: none; fill: #D62728; fill-opacity: 0.85;' />
+<circle cx='298.30' cy='326.85' r='2.95' style='stroke-width: 0.77; stroke: none; fill: #D62728; fill-opacity: 0.85;' />
+<polygon points='287.60,134.91 291.57,141.79 283.63,141.79 ' style='stroke-width: 0.77; stroke: none; fill: #D62728; fill-opacity: 0.85;' />
+<polygon points='122.54,61.47 126.51,68.35 118.57,68.35 ' style='stroke-width: 0.77; stroke: none; fill: #D62728; fill-opacity: 0.85;' />
+<circle cx='610.68' cy='334.94' r='2.95' style='stroke-width: 0.77; stroke: none; fill: #1F77B4; fill-opacity: 0.85;' />
+<circle cx='328.26' cy='202.97' r='2.95' style='stroke-width: 0.77; stroke: none; fill: #FF7F0E; fill-opacity: 0.85;' />
+<circle cx='386.54' cy='450.07' r='2.95' style='stroke-width: 0.77; stroke: none; fill: #FF7F0E; fill-opacity: 0.85;' />
+<circle cx='401.76' cy='218.93' r='2.95' style='stroke-width: 0.77; stroke: none; fill: #FF7F0E; fill-opacity: 0.85;' />
+<circle cx='193.18' cy='205.57' r='2.95' style='stroke-width: 0.77; stroke: none; fill: #D62728; fill-opacity: 0.85;' />
+<polygon points='472.56,163.30 476.53,170.17 468.59,170.17 ' style='stroke-width: 0.77; stroke: none; fill: #1F77B4; fill-opacity: 0.85;' />
+<circle cx='446.47' cy='242.04' r='2.95' style='stroke-width: 0.77; stroke: none; fill: #1F77B4; fill-opacity: 0.85;' />
+<circle cx='216.96' cy='220.20' r='2.95' style='stroke-width: 0.77; stroke: none; fill: #D62728; fill-opacity: 0.85;' />
+<circle cx='434.35' cy='304.12' r='2.95' style='stroke-width: 0.77; stroke: none; fill: #1F77B4; fill-opacity: 0.85;' />
+<circle cx='481.82' cy='324.61' r='2.95' style='stroke-width: 0.77; stroke: none; fill: #1F77B4; fill-opacity: 0.85;' />
+<circle cx='497.51' cy='279.47' r='2.95' style='stroke-width: 0.77; stroke: none; fill: #1F77B4; fill-opacity: 0.85;' />
+<circle cx='346.30' cy='145.19' r='2.95' style='stroke-width: 0.77; stroke: none; fill: #FF7F0E; fill-opacity: 0.85;' />
+<line x1='362.33' y1='172.10' x2='365.09' y2='169.86' style='stroke-width: 0.43; stroke: #FF7F0E; stroke-opacity: 0.40;' />
+<line x1='411.40' y1='226.42' x2='414.34' y2='224.18' style='stroke-width: 0.43; stroke: #FF7F0E; stroke-opacity: 0.40;' />
+<line x1='263.11' y1='136.75' x2='265.83' y2='138.85' style='stroke-width: 0.43; stroke: #D62728; stroke-opacity: 0.40;' />
+<line x1='196.69' y1='42.24' x2='194.01' y2='44.42' style='stroke-width: 0.43; stroke: #D62728; stroke-opacity: 0.40;' />
+<line x1='251.03' y1='71.36' x2='245.26' y2='77.67' style='stroke-width: 0.43; stroke: #D62728; stroke-opacity: 0.40;' />
+<line x1='243.46' y1='231.32' x2='246.10' y2='233.45' style='stroke-width: 0.43; stroke: #D62728; stroke-opacity: 0.40;' />
+<line x1='332.91' y1='255.36' x2='333.64' y2='258.82' style='stroke-width: 0.43; stroke: #FF7F0E; stroke-opacity: 0.40;' />
+<line x1='431.45' y1='195.95' x2='433.46' y2='194.61' style='stroke-width: 0.43; stroke: #1F77B4; stroke-opacity: 0.40;' />
+<line x1='618.71' y1='268.66' x2='615.78' y2='271.05' style='stroke-width: 0.43; stroke: #1F77B4; stroke-opacity: 0.40;' />
+<line x1='270.77' y1='284.78' x2='273.67' y2='287.07' style='stroke-width: 0.43; stroke: #D62728; stroke-opacity: 0.40;' />
+<line x1='451.78' y1='230.50' x2='448.87' y2='232.73' style='stroke-width: 0.43; stroke: #1F77B4; stroke-opacity: 0.40;' />
+<line x1='237.55' y1='91.40' x2='234.69' y2='89.23' style='stroke-width: 0.43; stroke: #D62728; stroke-opacity: 0.40;' />
+<line x1='423.98' y1='394.51' x2='421.14' y2='392.38' style='stroke-width: 0.43; stroke: #FF7F0E; stroke-opacity: 0.40;' />
+<line x1='375.56' y1='272.74' x2='372.62' y2='270.35' style='stroke-width: 0.43; stroke: #FF7F0E; stroke-opacity: 0.40;' />
+<line x1='159.48' y1='112.58' x2='162.38' y2='110.22' style='stroke-width: 0.43; stroke: #D62728; stroke-opacity: 0.40;' />
+<line x1='544.62' y1='357.86' x2='541.88' y2='355.63' style='stroke-width: 0.43; stroke: #1F77B4; stroke-opacity: 0.40;' />
+<line x1='296.72' y1='291.07' x2='294.02' y2='288.87' style='stroke-width: 0.43; stroke: #D62728; stroke-opacity: 0.40;' />
+<line x1='424.40' y1='325.40' x2='428.49' y2='322.24' style='stroke-width: 0.43; stroke: #FF7F0E; stroke-opacity: 0.40;' />
+<line x1='528.92' y1='290.23' x2='526.06' y2='288.07' style='stroke-width: 0.43; stroke: #1F77B4; stroke-opacity: 0.40;' />
+<line x1='109.79' y1='177.71' x2='108.02' y2='177.90' style='stroke-width: 0.43; stroke: #D62728; stroke-opacity: 0.40;' />
+<line x1='409.24' y1='260.76' x2='411.60' y2='259.01' style='stroke-width: 0.43; stroke: #FF7F0E; stroke-opacity: 0.40;' />
+<line x1='96.04' y1='70.12' x2='98.01' y2='72.13' style='stroke-width: 0.43; stroke: #D62728; stroke-opacity: 0.40;' />
+<line x1='383.30' y1='361.21' x2='380.46' y2='363.50' style='stroke-width: 0.43; stroke: #FF7F0E; stroke-opacity: 0.40;' />
+<line x1='336.68' y1='240.18' x2='334.43' y2='236.69' style='stroke-width: 0.43; stroke: #FF7F0E; stroke-opacity: 0.40;' />
+<line x1='393.87' y1='124.23' x2='396.74' y2='122.06' style='stroke-width: 0.43; stroke: #FF7F0E; stroke-opacity: 0.40;' />
+<line x1='442.35' y1='133.28' x2='438.02' y2='130.01' style='stroke-width: 0.43; stroke: #1F77B4; stroke-opacity: 0.40;' />
+<line x1='378.57' y1='409.32' x2='381.19' y2='411.45' style='stroke-width: 0.43; stroke: #FF7F0E; stroke-opacity: 0.40;' />
+<line x1='366.46' y1='111.30' x2='363.60' y2='113.47' style='stroke-width: 0.43; stroke: #FF7F0E; stroke-opacity: 0.40;' />
+<line x1='506.35' y1='310.12' x2='498.67' y2='316.19' style='stroke-width: 0.43; stroke: #1F77B4; stroke-opacity: 0.40;' />
+<line x1='344.03' y1='86.69' x2='341.24' y2='84.42' style='stroke-width: 0.43; stroke: #FF7F0E; stroke-opacity: 0.40;' />
+<line x1='336.49' y1='75.64' x2='333.63' y2='77.81' style='stroke-width: 0.43; stroke: #FF7F0E; stroke-opacity: 0.40;' />
+<line x1='463.05' y1='255.58' x2='461.11' y2='257.48' style='stroke-width: 0.43; stroke: #1F77B4; stroke-opacity: 0.40;' />
+<line x1='558.14' y1='272.49' x2='555.22' y2='274.87' style='stroke-width: 0.43; stroke: #1F77B4; stroke-opacity: 0.40;' />
+<line x1='213.21' y1='83.05' x2='216.11' y2='85.23' style='stroke-width: 0.43; stroke: #D62728; stroke-opacity: 0.40;' />
+<line x1='325.25' y1='357.88' x2='328.02' y2='360.11' style='stroke-width: 0.43; stroke: #FF7F0E; stroke-opacity: 0.40;' />
+<line x1='506.72' y1='289.34' x2='509.55' y2='287.21' style='stroke-width: 0.43; stroke: #1F77B4; stroke-opacity: 0.40;' />
+<line x1='290.69' y1='271.81' x2='293.42' y2='274.02' style='stroke-width: 0.43; stroke: #D62728; stroke-opacity: 0.40;' />
+<line x1='297.43' y1='189.91' x2='298.09' y2='193.36' style='stroke-width: 0.43; stroke: #D62728; stroke-opacity: 0.40;' />
+<line x1='448.68' y1='313.65' x2='446.54' y2='312.04' style='stroke-width: 0.43; stroke: #1F77B4; stroke-opacity: 0.40;' />
+<line x1='420.07' y1='375.28' x2='417.33' y2='373.06' style='stroke-width: 0.43; stroke: #FF7F0E; stroke-opacity: 0.40;' />
+<line x1='398.03' y1='318.43' x2='400.91' y2='320.63' style='stroke-width: 0.43; stroke: #FF7F0E; stroke-opacity: 0.40;' />
+<line x1='77.30' y1='78.98' x2='74.32' y2='76.64' style='stroke-width: 0.43; stroke: #D62728; stroke-opacity: 0.40;' />
+<line x1='310.99' y1='130.38' x2='308.17' y2='132.68' style='stroke-width: 0.43; stroke: #D62728; stroke-opacity: 0.40;' />
+<line x1='468.99' y1='349.75' x2='471.73' y2='351.98' style='stroke-width: 0.43; stroke: #1F77B4; stroke-opacity: 0.40;' />
+<line x1='261.37' y1='241.43' x2='264.13' y2='239.27' style='stroke-width: 0.43; stroke: #D62728; stroke-opacity: 0.40;' />
+<line x1='151.49' y1='90.52' x2='140.17' y2='79.21' style='stroke-width: 0.43; stroke: #D62728; stroke-opacity: 0.40;' />
+<line x1='469.31' y1='190.07' x2='466.48' y2='192.38' style='stroke-width: 0.43; stroke: #1F77B4; stroke-opacity: 0.40;' />
+<line x1='486.18' y1='357.55' x2='483.50' y2='355.38' style='stroke-width: 0.43; stroke: #1F77B4; stroke-opacity: 0.40;' />
+<line x1='311.45' y1='114.17' x2='314.32' y2='116.33' style='stroke-width: 0.43; stroke: #D62728; stroke-opacity: 0.40;' />
+<line x1='294.85' y1='329.62' x2='297.46' y2='327.52' style='stroke-width: 0.43; stroke: #D62728; stroke-opacity: 0.40;' />
+<line x1='284.34' y1='142.30' x2='286.79' y2='140.19' style='stroke-width: 0.43; stroke: #D62728; stroke-opacity: 0.40;' />
+<line x1='132.05' y1='58.50' x2='123.38' y2='65.39' style='stroke-width: 0.43; stroke: #D62728; stroke-opacity: 0.40;' />
+<line x1='607.02' y1='337.92' x2='609.85' y2='335.62' style='stroke-width: 0.43; stroke: #1F77B4; stroke-opacity: 0.40;' />
+<line x1='324.81' y1='205.75' x2='327.43' y2='203.64' style='stroke-width: 0.43; stroke: #FF7F0E; stroke-opacity: 0.40;' />
+<line x1='390.00' y1='447.28' x2='387.37' y2='449.40' style='stroke-width: 0.43; stroke: #FF7F0E; stroke-opacity: 0.40;' />
+<line x1='398.24' y1='216.08' x2='400.93' y2='218.26' style='stroke-width: 0.43; stroke: #FF7F0E; stroke-opacity: 0.40;' />
+<line x1='189.55' y1='202.63' x2='192.35' y2='204.90' style='stroke-width: 0.43; stroke: #D62728; stroke-opacity: 0.40;' />
+<line x1='476.35' y1='164.78' x2='473.39' y2='167.21' style='stroke-width: 0.43; stroke: #1F77B4; stroke-opacity: 0.40;' />
+<line x1='443.57' y1='245.12' x2='445.74' y2='242.82' style='stroke-width: 0.43; stroke: #1F77B4; stroke-opacity: 0.40;' />
+<line x1='213.41' y1='217.32' x2='216.14' y2='219.53' style='stroke-width: 0.43; stroke: #D62728; stroke-opacity: 0.40;' />
+<line x1='430.58' y1='301.04' x2='433.53' y2='303.44' style='stroke-width: 0.43; stroke: #1F77B4; stroke-opacity: 0.40;' />
+<line x1='485.36' y1='327.47' x2='482.65' y2='325.28' style='stroke-width: 0.43; stroke: #1F77B4; stroke-opacity: 0.40;' />
+<line x1='494.05' y1='276.69' x2='496.68' y2='278.80' style='stroke-width: 0.43; stroke: #1F77B4; stroke-opacity: 0.40;' />
+<line x1='350.02' y1='148.22' x2='347.13' y2='145.86' style='stroke-width: 0.43; stroke: #FF7F0E; stroke-opacity: 0.40;' />
+<text x='356.64' y='178.39' text-anchor='middle' style='font-size: 6.54px;fill: #FF7F0E; font-family: "Liberation Sans";' textLength='107.81px' lengthAdjust='spacingAndGlyphs'>Acute Lymphoblastic Leukemia (ALL)</text>
+<text x='396.31' y='232.72' text-anchor='middle' style='font-size: 6.54px;fill: #FF7F0E; font-family: "Liberation Sans";' textLength='90.66px' lengthAdjust='spacingAndGlyphs'>Acute Myeloid Leukemia (AML)</text>
+<text x='251.85' y='134.95' text-anchor='middle' style='font-size: 6.54px;fill: #D62728; font-family: "Liberation Sans";' textLength='76.89px' lengthAdjust='spacingAndGlyphs'>Adenoid Cystic Carcinoma</text>
+<text x='202.28' y='40.44' text-anchor='middle' style='font-size: 6.54px;fill: #D62728; font-family: "Liberation Sans";' textLength='75.06px' lengthAdjust='spacingAndGlyphs'>Adrenocortical Carcinoma</text>
+<text x='253.44' y='69.56' text-anchor='middle' style='font-size: 6.54px;fill: #D62728; font-family: "Liberation Sans";' textLength='131.97px' lengthAdjust='spacingAndGlyphs'>Adult-type Granulosa Cell Tumor of the Ovary</text>
+<text x='237.63' y='229.52' text-anchor='middle' style='font-size: 6.54px;fill: #D62728; font-family: "Liberation Sans";' textLength='117.97px' lengthAdjust='spacingAndGlyphs'>Anaplastic Large Cell Lymphoma (ALCL)</text>
+<text x='306.09' y='255.26' text-anchor='middle' style='font-size: 6.54px;fill: #FF7F0E; font-family: "Liberation Sans";' textLength='50.05px' lengthAdjust='spacingAndGlyphs'>Bones and Joints</text>
+<text x='381.78' y='200.34' text-anchor='middle' style='font-size: 6.54px;fill: #1F77B4; font-family: "Liberation Sans";' textLength='95.73px' lengthAdjust='spacingAndGlyphs'>Brain and Other Nervous System</text>
+<text x='624.43' y='266.86' text-anchor='middle' style='font-size: 6.54px;fill: #1F77B4; font-family: "Liberation Sans";' textLength='18.86px' lengthAdjust='spacingAndGlyphs'>Breast</text>
+<text x='263.11' y='282.98' text-anchor='middle' style='font-size: 6.54px;fill: #D62728; font-family: "Liberation Sans";' textLength='52.33px' lengthAdjust='spacingAndGlyphs'>Burkitt Lymphoma</text>
+<text x='465.99' y='228.70' text-anchor='middle' style='font-size: 6.54px;fill: #1F77B4; font-family: "Liberation Sans";' textLength='34.09px' lengthAdjust='spacingAndGlyphs'>Cervix Uteri</text>
+<text x='254.66' y='97.69' text-anchor='middle' style='font-size: 6.54px;fill: #D62728; font-family: "Liberation Sans";' textLength='50.03px' lengthAdjust='spacingAndGlyphs'>Chondrosarcoma</text>
+<text x='463.27' y='400.81' text-anchor='middle' style='font-size: 6.54px;fill: #FF7F0E; font-family: "Liberation Sans";' textLength='108.53px' lengthAdjust='spacingAndGlyphs'>Chronic Lymphocytic Leukemia (CLL)</text>
+<text x='381.25' y='279.03' text-anchor='middle' style='font-size: 6.54px;fill: #FF7F0E; font-family: "Liberation Sans";' textLength='96.81px' lengthAdjust='spacingAndGlyphs'>Chronic Myeloid Leukemia (CML)</text>
+<text x='153.75' y='118.87' text-anchor='middle' style='font-size: 6.54px;fill: #D62728; font-family: "Liberation Sans";' textLength='73.23px' lengthAdjust='spacingAndGlyphs'>CIC-rearranged Sarcoma</text>
+<text x='550.25' y='364.15' text-anchor='middle' style='font-size: 6.54px;fill: #1F77B4; font-family: "Liberation Sans";' textLength='54.03px' lengthAdjust='spacingAndGlyphs'>Colon and Rectum</text>
+<text x='302.32' y='297.36' text-anchor='middle' style='font-size: 6.54px;fill: #D62728; font-family: "Liberation Sans";' textLength='168.23px' lengthAdjust='spacingAndGlyphs'>Cutaneous T-Cell Lymphoma (Mycosis Fungoides/Sezary)</text>
+<text x='409.87' y='331.69' text-anchor='middle' style='font-size: 6.54px;fill: #FF7F0E; font-family: "Liberation Sans";' textLength='119.30px' lengthAdjust='spacingAndGlyphs'>Diffuse Large B-Cell Lymphoma (DLBCL)</text>
+<text x='553.78' y='296.52' text-anchor='middle' style='font-size: 6.54px;fill: #1F77B4; font-family: "Liberation Sans";' textLength='68.17px' lengthAdjust='spacingAndGlyphs'>Endometrial Carcinoma</text>
+<text x='171.07' y='179.95' text-anchor='middle' style='font-size: 6.54px;fill: #D62728; font-family: "Liberation Sans";' textLength='118.95px' lengthAdjust='spacingAndGlyphs'>Epitheloid Hemangioendothelioma (EHE)</text>
+<text x='391.12' y='265.11' text-anchor='middle' style='font-size: 6.54px;fill: #FF7F0E; font-family: "Liberation Sans";' textLength='32.64px' lengthAdjust='spacingAndGlyphs'>Esophagus</text>
+<text x='94.78' y='68.32' text-anchor='middle' style='font-size: 6.54px;fill: #D62728; font-family: "Liberation Sans";' textLength='89.55px' lengthAdjust='spacingAndGlyphs'>Fibrolamellar Carcinoma (FLC)</text>
+<text x='389.65' y='359.41' text-anchor='middle' style='font-size: 6.54px;fill: #FF7F0E; font-family: "Liberation Sans";' textLength='59.94px' lengthAdjust='spacingAndGlyphs'>Follicular Lymphoma</text>
+<text x='380.37' y='244.55' text-anchor='middle' style='font-size: 6.54px;fill: #FF7F0E; font-family: "Liberation Sans";' textLength='83.77px' lengthAdjust='spacingAndGlyphs'>Gallbladder and Other Biliary</text>
+<text x='372.67' y='130.53' text-anchor='middle' style='font-size: 6.54px;fill: #FF7F0E; font-family: "Liberation Sans";' textLength='59.11px' lengthAdjust='spacingAndGlyphs'>Glioblastoma (GBM)</text>
+<text x='476.03' y='139.57' text-anchor='middle' style='font-size: 6.54px;fill: #1F77B4; font-family: "Liberation Sans";' textLength='133.81px' lengthAdjust='spacingAndGlyphs'>High-Grade Serous Ovarian Cancer (HGSOC)</text>
+<text x='372.95' y='407.52' text-anchor='middle' style='font-size: 6.54px;fill: #FF7F0E; font-family: "Liberation Sans";' textLength='57.77px' lengthAdjust='spacingAndGlyphs'>Hodgkin Lymphoma</text>
+<text x='383.70' y='109.50' text-anchor='middle' style='font-size: 6.54px;fill: #FF7F0E; font-family: "Liberation Sans";' textLength='112.77px' lengthAdjust='spacingAndGlyphs'>Intrahepatic Cholangiocarcinoma (ICC)</text>
+<text x='524.01' y='308.32' text-anchor='middle' style='font-size: 6.54px;fill: #1F77B4; font-family: "Liberation Sans";' textLength='70.73px' lengthAdjust='spacingAndGlyphs'>Kidney and Renal Pelvis</text>
+<text x='349.72' y='92.98' text-anchor='middle' style='font-size: 6.54px;fill: #FF7F0E; font-family: "Liberation Sans";' textLength='69.25px' lengthAdjust='spacingAndGlyphs'>Leiomyosarcoma (LMS)</text>
+<text x='355.74' y='73.84' text-anchor='middle' style='font-size: 6.54px;fill: #FF7F0E; font-family: "Liberation Sans";' textLength='58.38px' lengthAdjust='spacingAndGlyphs'>Liposarcoma (LIPO)</text>
+<text x='510.18' y='255.46' text-anchor='middle' style='font-size: 6.54px;fill: #1F77B4; font-family: "Liberation Sans";' textLength='90.66px' lengthAdjust='spacingAndGlyphs'>Liver and Intrahepatic Bile Duct</text>
+<text x='563.81' y='270.69' text-anchor='middle' style='font-size: 6.54px;fill: #1F77B4; font-family: "Liberation Sans";' textLength='56.56px' lengthAdjust='spacingAndGlyphs'>Lung and Bronchus</text>
+<text x='184.92' y='81.25' text-anchor='middle' style='font-size: 6.54px;fill: #D62728; font-family: "Liberation Sans";' textLength='150.83px' lengthAdjust='spacingAndGlyphs'>Malignant Peripheral Nerve Sheath Tumor (MPNST)</text>
+<text x='319.22' y='356.08' text-anchor='middle' style='font-size: 6.54px;fill: #FF7F0E; font-family: "Liberation Sans";' textLength='66.47px' lengthAdjust='spacingAndGlyphs'>Mantle Cell Lymphoma</text>
+<text x='481.04' y='295.64' text-anchor='middle' style='font-size: 6.54px;fill: #1F77B4; font-family: "Liberation Sans";' textLength='63.09px' lengthAdjust='spacingAndGlyphs'>Melanoma of the Skin</text>
+<text x='284.80' y='270.01' text-anchor='middle' style='font-size: 6.54px;fill: #D62728; font-family: "Liberation Sans";' textLength='68.17px' lengthAdjust='spacingAndGlyphs'>Melanoma, Eye (Uveal)</text>
+<text x='275.33' y='189.80' text-anchor='middle' style='font-size: 6.54px;fill: #D62728; font-family: "Liberation Sans";' textLength='40.61px' lengthAdjust='spacingAndGlyphs'>Mesothelioma</text>
+<text x='467.57' y='319.95' text-anchor='middle' style='font-size: 6.54px;fill: #1F77B4; font-family: "Liberation Sans";' textLength='50.77px' lengthAdjust='spacingAndGlyphs'>Multiple Myeloma</text>
+<text x='425.74' y='381.57' text-anchor='middle' style='font-size: 6.54px;fill: #FF7F0E; font-family: "Liberation Sans";' textLength='98.28px' lengthAdjust='spacingAndGlyphs'>Myelodysplastic Syndrome (MDS)</text>
+<text x='383.55' y='316.63' text-anchor='middle' style='font-size: 6.54px;fill: #FF7F0E; font-family: "Liberation Sans";' textLength='102.98px' lengthAdjust='spacingAndGlyphs'>Myeloproliferative Neoplasm (MPN)</text>
+<text x='85.82' y='85.28' text-anchor='middle' style='font-size: 6.54px;fill: #D62728; font-family: "Liberation Sans";' textLength='71.44px' lengthAdjust='spacingAndGlyphs'>Myoepithelial Carcinoma</text>
+<text x='316.70' y='128.58' text-anchor='middle' style='font-size: 6.54px;fill: #D62728; font-family: "Liberation Sans";' textLength='38.44px' lengthAdjust='spacingAndGlyphs'>Nasopharynx</text>
+<text x='463.25' y='347.95' text-anchor='middle' style='font-size: 6.54px;fill: #1F77B4; font-family: "Liberation Sans";' textLength='70.72px' lengthAdjust='spacingAndGlyphs'>Oral Cavity and Pharynx</text>
+<text x='252.64' y='247.72' text-anchor='middle' style='font-size: 6.54px;fill: #D62728; font-family: "Liberation Sans";' textLength='42.42px' lengthAdjust='spacingAndGlyphs'>Osteosarcoma</text>
+<text x='157.63' y='96.81' text-anchor='middle' style='font-size: 6.54px;fill: #D62728; font-family: "Liberation Sans";' textLength='129.78px' lengthAdjust='spacingAndGlyphs'>Ovarian Sex Cord-Stromal Tumor (non-GCT)</text>
+<text x='474.88' y='188.27' text-anchor='middle' style='font-size: 6.54px;fill: #1F77B4; font-family: "Liberation Sans";' textLength='17.41px' lengthAdjust='spacingAndGlyphs'>Ovary</text>
+<text x='492.02' y='363.84' text-anchor='middle' style='font-size: 6.54px;fill: #1F77B4; font-family: "Liberation Sans";' textLength='27.56px' lengthAdjust='spacingAndGlyphs'>Pancreas</text>
+<text x='259.01' y='112.37' text-anchor='middle' style='font-size: 6.54px;fill: #D62728; font-family: "Liberation Sans";' textLength='122.17px' lengthAdjust='spacingAndGlyphs'>Pancreatic Neuroendocrine Tumor (pNET)</text>
+<text x='288.99' y='335.91' text-anchor='middle' style='font-size: 6.54px;fill: #D62728; font-family: "Liberation Sans";' textLength='82.30px' lengthAdjust='spacingAndGlyphs'>Peripheral T-Cell Lymphoma</text>
+<text x='280.99' y='148.59' text-anchor='middle' style='font-size: 6.54px;fill: #D62728; font-family: "Liberation Sans";' textLength='64.19px' lengthAdjust='spacingAndGlyphs'>Pleomorphic Sarcoma</text>
+<text x='150.50' y='56.70' text-anchor='middle' style='font-size: 6.54px;fill: #D62728; font-family: "Liberation Sans";' textLength='113.52px' lengthAdjust='spacingAndGlyphs'>Pleomorphic Xanthoastrocytoma (PXA)</text>
+<text x='601.33' y='344.22' text-anchor='middle' style='font-size: 6.54px;fill: #1F77B4; font-family: "Liberation Sans";' textLength='24.30px' lengthAdjust='spacingAndGlyphs'>Prostate</text>
+<text x='319.04' y='212.05' text-anchor='middle' style='font-size: 6.54px;fill: #FF7F0E; font-family: "Liberation Sans";' textLength='42.44px' lengthAdjust='spacingAndGlyphs'>Salivary Gland</text>
+<text x='395.82' y='445.48' text-anchor='middle' style='font-size: 6.54px;fill: #FF7F0E; font-family: "Liberation Sans";' textLength='42.80px' lengthAdjust='spacingAndGlyphs'>Small Intestine</text>
+<text x='392.73' y='214.28' text-anchor='middle' style='font-size: 6.54px;fill: #FF7F0E; font-family: "Liberation Sans";' textLength='77.59px' lengthAdjust='spacingAndGlyphs'>Soft Tissue including Heart</text>
+<text x='183.88' y='200.83' text-anchor='middle' style='font-size: 6.54px;fill: #D62728; font-family: "Liberation Sans";' textLength='65.61px' lengthAdjust='spacingAndGlyphs'>Solitary Fibrous Tumor</text>
+<text x='481.93' y='162.98' text-anchor='middle' style='font-size: 6.54px;fill: #1F77B4; font-family: "Liberation Sans";' textLength='97.56px' lengthAdjust='spacingAndGlyphs'>Squamous Cell Carcinoma (SCC)</text>
+<text x='442.37' y='251.41' text-anchor='middle' style='font-size: 6.54px;fill: #1F77B4; font-family: "Liberation Sans";' textLength='25.75px' lengthAdjust='spacingAndGlyphs'>Stomach</text>
+<text x='207.75' y='215.52' text-anchor='middle' style='font-size: 6.54px;fill: #D62728; font-family: "Liberation Sans";' textLength='52.59px' lengthAdjust='spacingAndGlyphs'>Synovial Sarcoma</text>
+<text x='424.89' y='299.24' text-anchor='middle' style='font-size: 6.54px;fill: #1F77B4; font-family: "Liberation Sans";' textLength='16.69px' lengthAdjust='spacingAndGlyphs'>Testis</text>
+<text x='490.97' y='333.76' text-anchor='middle' style='font-size: 6.54px;fill: #1F77B4; font-family: "Liberation Sans";' textLength='21.75px' lengthAdjust='spacingAndGlyphs'>Thyroid</text>
+<text x='488.22' y='274.89' text-anchor='middle' style='font-size: 6.54px;fill: #1F77B4; font-family: "Liberation Sans";' textLength='45.33px' lengthAdjust='spacingAndGlyphs'>Urinary Bladder</text>
+<text x='355.65' y='154.51' text-anchor='middle' style='font-size: 6.54px;fill: #FF7F0E; font-family: "Liberation Sans";' textLength='70.34px' lengthAdjust='spacingAndGlyphs'>Uterine Carcinosarcoma</text>
+<rect x='46.41' y='24.84' width='595.61' height='445.48' style='stroke-width: 1.16; stroke: #333333;' />
+</g>
+<g clip-path='url(#cpMC4wMHw2NDguMDB8MC4wMHw1MDQuMDA=)'>
+<text x='41.03' y='465.58' text-anchor='end' style='font-size: 9.60px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='5.33px' lengthAdjust='spacingAndGlyphs'>1</text>
+<text x='41.03' y='337.63' text-anchor='end' style='font-size: 9.60px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='10.66px' lengthAdjust='spacingAndGlyphs'>10</text>
+<text x='41.03' y='209.69' text-anchor='end' style='font-size: 9.60px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='15.98px' lengthAdjust='spacingAndGlyphs'>100</text>
+<text x='41.03' y='81.75' text-anchor='end' style='font-size: 9.60px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='21.31px' lengthAdjust='spacingAndGlyphs'>1000</text>
+<polyline points='43.42,462.28 46.41,462.28 ' style='stroke-width: 1.16; stroke: #333333; stroke-linecap: butt;' />
+<polyline points='43.42,334.34 46.41,334.34 ' style='stroke-width: 1.16; stroke: #333333; stroke-linecap: butt;' />
+<polyline points='43.42,206.40 46.41,206.40 ' style='stroke-width: 1.16; stroke: #333333; stroke-linecap: butt;' />
+<polyline points='43.42,78.45 46.41,78.45 ' style='stroke-width: 1.16; stroke: #333333; stroke-linecap: butt;' />
+<polyline points='58.09,473.31 58.09,470.32 ' style='stroke-width: 1.16; stroke: #333333; stroke-linecap: butt;' />
+<polyline points='193.18,473.31 193.18,470.32 ' style='stroke-width: 1.16; stroke: #333333; stroke-linecap: butt;' />
+<polyline points='328.26,473.31 328.26,470.32 ' style='stroke-width: 1.16; stroke: #333333; stroke-linecap: butt;' />
+<polyline points='463.35,473.31 463.35,470.32 ' style='stroke-width: 1.16; stroke: #333333; stroke-linecap: butt;' />
+<polyline points='598.44,473.31 598.44,470.32 ' style='stroke-width: 1.16; stroke: #333333; stroke-linecap: butt;' />
+<text x='58.09' y='482.30' text-anchor='middle' style='font-size: 9.60px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='24.50px' lengthAdjust='spacingAndGlyphs'>1e-02</text>
+<text x='193.18' y='482.30' text-anchor='middle' style='font-size: 9.60px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='24.50px' lengthAdjust='spacingAndGlyphs'>1e-01</text>
+<text x='328.26' y='482.30' text-anchor='middle' style='font-size: 9.60px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='26.92px' lengthAdjust='spacingAndGlyphs'>1e+00</text>
+<text x='463.35' y='482.30' text-anchor='middle' style='font-size: 9.60px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='26.92px' lengthAdjust='spacingAndGlyphs'>1e+01</text>
+<text x='598.44' y='482.30' text-anchor='middle' style='font-size: 9.60px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='26.92px' lengthAdjust='spacingAndGlyphs'>1e+02</text>
+<text x='344.22' y='495.53' text-anchor='middle' style='font-size: 12.00px; font-family: "Liberation Sans";' textLength='272.09px' lengthAdjust='spacingAndGlyphs'>SEER age-adjusted incidence rate (per 100,000/yr)</text>
+<text transform='translate(14.24,247.58) rotate(-90)' text-anchor='middle' style='font-size: 12.00px; font-family: "Liberation Sans";' textLength='211.39px' lengthAdjust='spacingAndGlyphs'>Fusion events per 1,000 cases/samples</text>
+<rect x='58.32' y='321.87' width='123.13' height='63.80' style='stroke-width: 1.16; stroke: none; fill: #FFFFFF; fill-opacity: 0.60;' />
+<rect x='64.30' y='327.84' width='17.28' height='17.28' style='stroke-width: 1.16; stroke: none; fill: #FFFFFF;' />
+<circle cx='72.94' cy='336.48' r='2.95' style='stroke-width: 0.77; stroke: #1F77B4; stroke-opacity: 0.85; fill: #1F77B4; fill-opacity: 0.85;' />
+<text x='72.94' y='338.73' text-anchor='middle' style='font-size: 6.54px;fill: #1F77B4; font-family: "Liberation Sans";' textLength='3.62px' lengthAdjust='spacingAndGlyphs'>a</text>
+<rect x='64.30' y='345.12' width='17.28' height='17.28' style='stroke-width: 1.16; stroke: none; fill: #FFFFFF;' />
+<circle cx='72.94' cy='353.76' r='2.95' style='stroke-width: 0.77; stroke: #FF7F0E; stroke-opacity: 0.85; fill: #FF7F0E; fill-opacity: 0.85;' />
+<text x='72.94' y='356.01' text-anchor='middle' style='font-size: 6.54px;fill: #FF7F0E; font-family: "Liberation Sans";' textLength='3.62px' lengthAdjust='spacingAndGlyphs'>a</text>
+<rect x='64.30' y='362.40' width='17.28' height='17.28' style='stroke-width: 1.16; stroke: none; fill: #FFFFFF;' />
+<circle cx='72.94' cy='371.04' r='2.95' style='stroke-width: 0.77; stroke: #D62728; stroke-opacity: 0.85; fill: #D62728; fill-opacity: 0.85;' />
+<text x='72.94' y='373.29' text-anchor='middle' style='font-size: 6.54px;fill: #D62728; font-family: "Liberation Sans";' textLength='3.62px' lengthAdjust='spacingAndGlyphs'>a</text>
+<text x='87.56' y='339.78' style='font-size: 9.60px; font-family: "Liberation Sans";' textLength='87.92px' lengthAdjust='spacingAndGlyphs'>Common (&gt;=6/100k)</text>
+<text x='87.56' y='357.06' style='font-size: 9.60px; font-family: "Liberation Sans";' textLength='67.11px' lengthAdjust='spacingAndGlyphs'>Rare (1-6/100k)</text>
+<text x='87.56' y='374.34' style='font-size: 9.60px; font-family: "Liberation Sans";' textLength='87.11px' lengthAdjust='spacingAndGlyphs'>Ultra Rare (&lt;1/100k)</text>
+<rect x='58.32' y='397.62' width='99.73' height='63.80' style='stroke-width: 1.16; stroke: none; fill: #FFFFFF; fill-opacity: 0.60;' />
+<rect x='64.30' y='403.59' width='17.28' height='17.28' style='stroke-width: 1.16; stroke: none; fill: #FFFFFF;' />
+<circle cx='72.94' cy='412.23' r='2.95' style='stroke-width: 0.77; stroke: none; fill: #000000; fill-opacity: 0.85;' />
+<rect x='64.30' y='420.87' width='17.28' height='17.28' style='stroke-width: 1.16; stroke: none; fill: #FFFFFF;' />
+<polygon points='72.94,424.93 76.91,431.81 68.97,431.81 ' style='stroke-width: 0.77; stroke: none; fill: #000000; fill-opacity: 0.85;' />
+<rect x='64.30' y='438.15' width='17.28' height='17.28' style='stroke-width: 1.16; stroke: none; fill: #FFFFFF;' />
+<polygon points='69.99,449.74 75.89,449.74 75.89,443.85 69.99,443.85 ' style='stroke-width: 0.77; stroke: none; fill: #000000; fill-opacity: 0.85;' />
+<text x='87.56' y='415.53' style='font-size: 9.60px; font-family: "Liberation Sans";' textLength='54.88px' lengthAdjust='spacingAndGlyphs'>Mitelman DB</text>
+<text x='87.56' y='432.81' style='font-size: 9.60px; font-family: "Liberation Sans";' textLength='55.94px' lengthAdjust='spacingAndGlyphs'>FHCC cohort</text>
+<text x='87.56' y='450.09' style='font-size: 9.60px; font-family: "Liberation Sans";' textLength='64.52px' lengthAdjust='spacingAndGlyphs'>St. Jude cohort</text>
+<text x='46.41' y='15.88' style='font-size: 14.40px; font-weight: bold; font-family: "Liberation Sans";' textLength='531.92px' lengthAdjust='spacingAndGlyphs'>Fusion density vs incidence, pediatric excluded (r=-0.60 [-0.73,-0.41], p=2e-07)</text>
+</g>
+</g>
+</svg>

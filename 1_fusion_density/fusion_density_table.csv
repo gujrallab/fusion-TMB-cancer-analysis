@@ -1,0 +1,71 @@
+Category,Fusion_Event_Count,Denominator,Incidence_Rate_per_100k,Fusion_per_1000_cases,Rarity,Data_Source,Median_Age,Resid_Fusion_AgeAdj
+Desmoplastic Small Round Cell Tumor (DSRCT),12,12,0.01,1000.0,Ultra Rare (<1/100k),St. Jude cohort,24.6,0.5385155735250073
+Myoepithelial Carcinoma,46,44.0,0.013,1045.4545454545455,Ultra Rare (<1/100k),Mitelman DB,72.0,1.3629822707147983
+Fibrolamellar Carcinoma (FLC),21,16,0.02,1312.5,Ultra Rare (<1/100k),FHCC cohort,22.0,0.6124499065062619
+Epitheloid Hemangioendothelioma (EHE),1,1,0.023,1000.0,Ultra Rare (<1/100k),FHCC cohort,45.0,0.8850407941301941
+Pleomorphic Xanthoastrocytoma (PXA),5,4,0.03,1250.0,Ultra Rare (<1/100k),FHCC cohort,21.5,0.5827673422254125
+Ovarian Sex Cord-Stromal Tumor (non-GCT),1,1,0.04,1000.0,Ultra Rare (<1/100k),FHCC cohort,45.0,0.8850407941301941
+CIC-rearranged Sarcoma,4,7,0.06,571.4285714285714,Ultra Rare (<1/100k),St. Jude cohort,27.0,0.3362451978510874
+Adrenocortical Carcinoma,638,350.0,0.1,1822.857142857143,Ultra Rare (<1/100k),Mitelman DB,55.0,1.3156587327193092
+Solitary Fibrous Tumor,34,335.0,0.1,101.49253731343283,Ultra Rare (<1/100k),Mitelman DB,55.0,0.06134020835383236
+Rhabdomyosarcoma,122,450.0,0.13,271.11111111111114,Ultra Rare (<1/100k),Mitelman DB,16.0,-0.17442127120326534
+Ewing Sarcoma,90,470.0,0.14,191.48936170212767,Ultra Rare (<1/100k),Mitelman DB,15.0,-0.3424104670208852
+Synovial Sarcoma,39,500.0,0.15,78.0,Ultra Rare (<1/100k),Mitelman DB,35.0,-0.39272990739755453
+Malignant Peripheral Nerve Sheath Tumor (MPNST),7,8,0.15,875.0,Ultra Rare (<1/100k),St. Jude cohort,38.0,0.7081431341997471
+Pheochromocytoma and Paraganglioma,0,4,0.16,0.0,Ultra Rare (<1/100k),St. Jude cohort,50.0,
+Neuroblastoma,127,650.0,0.19,195.3846153846154,Ultra Rare (<1/100k),Mitelman DB,1.6,-0.5612842618638183
+Wilms Tumor,298,182,0.19,1637.3626373626373,Ultra Rare (<1/100k),St. Jude cohort,3.5,0.3942446577157246
+Chondrosarcoma,5,5,0.2,1000.0,Ultra Rare (<1/100k),FHCC cohort,50.0,0.9699734462393081
+Adult-type Granulosa Cell Tumor of the Ovary,1,1,0.24,1000.0,Ultra Rare (<1/100k),FHCC cohort,52.0,1.0039465070829543
+Anaplastic Large Cell Lymphoma (ALCL),51,840.0,0.25,60.714285714285715,Ultra Rare (<1/100k),Mitelman DB,54.0,-0.17878954203734532
+Osteosarcoma,56,1000.0,0.34,56.0,Ultra Rare (<1/100k),Mitelman DB,20.0,-0.7914344394091779
+Adenoid Cystic Carcinoma,1,1,0.35,1000.0,Ultra Rare (<1/100k),FHCC cohort,57.0,1.0888791591920686
+Burkitt Lymphoma,31,1340.0,0.4,23.134328358208954,Ultra Rare (<1/100k),Mitelman DB,49.0,-0.6827561887130495
+Pleomorphic Sarcoma,1,1,0.5,1000.0,Ultra Rare (<1/100k),FHCC cohort,67.0,1.2587444634102973
+Cutaneous T-Cell Lymphoma (Mycosis Fungoides/Sezary),39,1700.0,0.55,22.941176470588236,Ultra Rare (<1/100k),Mitelman DB,60.0,-0.49954556389423765
+"Melanoma, Eye (Uveal)",55,1880.0,0.56,29.25531914893617,Ultra Rare (<1/100k),Mitelman DB,63.0,-0.34299681804643
+Mesothelioma,335,2700.0,0.6,124.07407407407408,Ultra Rare (<1/100k),Mitelman DB,72.0,0.43735815839726966
+Peripheral T-Cell Lymphoma,23,2010.0,0.6,11.44278606965174,Ultra Rare (<1/100k),Mitelman DB,62.0,-0.7676564101017129
+Nasopharynx,875,2350.0,0.7,372.3404255319149,Ultra Rare (<1/100k),Mitelman DB,54.5,0.6173530238880882
+Pancreatic Neuroendocrine Tumor (pNET),2,4,0.8,500.0,Ultra Rare (<1/100k),St. Jude cohort,61.0,0.855795285215379
+Salivary Gland,234,2200.0,1.0,106.36363636363637,Rare (1-6/100k),Mitelman DB,55.0,0.08169927493635942
+Mantle Cell Lymphoma,21,3380.0,1.01,6.21301775147929,Rare (1-6/100k),Mitelman DB,65.0,-0.9819260029770838
+Liposarcoma (LIPO),2,2,1.08,1000.0,Rare (1-6/100k),FHCC cohort,59.0,1.1228522200357143
+Gallbladder and Other Biliary,218,3700.0,1.1,58.91891891891892,Rare (1-6/100k),Mitelman DB,73.0,0.13091841547884453
+Bones and Joints,157,4110.0,1.1,38.19951338199513,Rare (1-6/100k),Mitelman DB,48.0,-0.4819417840711726
+Leiomyosarcoma (LMS),10,6,1.23,1666.6666666666667,Rare (1-6/100k),FHCC cohort,63.0,1.412647091339362
+Uterine Carcinosarcoma,692,2300.0,1.36,300.86956521739125,Rare (1-6/100k),Mitelman DB,68.0,0.7541092522712853
+Intrahepatic Cholangiocarcinoma (ICC),10,8,1.8,1250.0,Rare (1-6/100k),FHCC cohort,66.0,1.3386679459965307
+Acute Lymphoblastic Leukemia (ALL),1221,6250.0,1.9,195.36,Rare (1-6/100k),Mitelman DB,18.0,-0.282759880658217
+Chronic Myeloid Leukemia (CML),309,9650.0,2.1,32.020725388601036,Rare (1-6/100k),Mitelman DB,67.0,-0.23582437050866067
+Follicular Lymphoma,47,8040.0,2.4,5.845771144278607,Rare (1-6/100k),Mitelman DB,64.0,-1.025373318667905
+Hodgkin Lymphoma,22,8920.0,2.5,2.4663677130044843,Rare (1-6/100k),Mitelman DB,38.0,-1.8418070923764829
+Small Intestine,18,14450.0,2.7,1.245674740484429,Rare (1-6/100k),Mitelman DB,66.0,-1.662837409000786
+Glioblastoma (GBM),6,6,3.26,1000.0,Rare (1-6/100k),FHCC cohort,65.0,1.2247714025666516
+Soft Tissue including Heart,1110,13910.0,3.5,79.79870596693027,Rare (1-6/100k),Mitelman DB,63.0,0.09279419051761706
+Myeloproliferative Neoplasm (MPN),148,11700.0,3.5,12.64957264957265,Rare (1-6/100k),Mitelman DB,62.0,-0.7241123350500211
+Esophagus,884,22530.0,4.2,39.23657345761207,Rare (1-6/100k),Mitelman DB,69.0,-0.11359140245681454
+Acute Myeloid Leukemia (AML),1669,22720.0,4.4,73.45950704225353,Rare (1-6/100k),Mitelman DB,70.0,0.17575206431603174
+Myelodysplastic Syndrome (MDS),76,15075.0,4.5,5.041459369817578,Rare (1-6/100k),Mitelman DB,76.0,-0.8858204913246942
+Chronic Lymphocytic Leukemia (CLL),81,22760.0,4.8,3.5588752196836553,Rare (1-6/100k),Mitelman DB,71.0,-1.121996653746795
+Diffuse Large B-Cell Lymphoma (DLBCL),236,18760.0,5.6,12.57995735607676,Rare (1-6/100k),Mitelman DB,67.0,-0.6415763676626418
+Brain and Other Nervous System,3091,24740.0,6.1,124.93936944219887,Common (>=6/100k),Mitelman DB,61.0,0.2535245906495631
+Testis,169,9810.0,6.1,17.227319062181447,Common (>=6/100k),Mitelman DB,33.0,-1.0825798736979555
+High-Grade Serous Ovarian Cancer (HGSOC),2,2,6.4,1000.0,Common (>=6/100k),FHCC cohort,63.0,1.190798341723006
+Multiple Myeloma,544,36000.0,7.4,15.111111111111112,Common (>=6/100k),Mitelman DB,69.0,-0.5279860768151641
+Stomach,1659,31510.0,7.5,52.64995239606474,Common (>=6/100k),Mitelman DB,68.0,-0.0028710233175186506
+Cervix Uteri,830,13490.0,7.7,61.52705707931801,Common (>=6/100k),Mitelman DB,50.0,-0.24096041105652222
+Liver and Intrahepatic Bile Duct,1666,42340.0,9.5,39.348134152102034,Common (>=6/100k),Mitelman DB,68.0,-0.12934486278050406
+Ovary,2671,21010.0,10.4,127.12993812470252,Common (>=6/100k),Mitelman DB,63.0,0.2950461773384263
+Oral Cavity and Pharynx,435,60480.0,11.7,7.192460317460317,Common (>=6/100k),Mitelman DB,65.0,-0.9183511229718612
+Squamous Cell Carcinoma (SCC),4,4,11.7,1000.0,Common (>=6/100k),FHCC cohort,65.0,1.2247714025666516
+Thyroid,539,45240.0,13.7,11.91423519009726,Common (>=6/100k),Mitelman DB,51.0,-0.9369738544055477
+Pancreas,468,67530.0,13.9,6.9302532207907594,Common (>=6/100k),Mitelman DB,71.0,-0.8325603115484694
+Urinary Bladder,2269,84530.0,17.9,26.84254110966521,Common (>=6/100k),Mitelman DB,73.0,-0.21051272714948044
+Kidney and Renal Pelvis,1102,80450.0,18.0,13.697949036668739,Common (>=6/100k),Mitelman DB,65.0,-0.6385730513526304
+Melanoma of the Skin,2646,112000.0,22.3,23.625,Common (>=6/100k),Mitelman DB,67.0,-0.36788371940840214
+Endometrial Carcinoma,1588,68270.0,28.7,23.26058297934671,Common (>=6/100k),Mitelman DB,64.0,-0.42559453261577107
+Colon and Rectum,1096,158850.0,37.6,6.8995908089392515,Common (>=6/100k),Mitelman DB,66.0,-0.9194187320263414
+Lung and Bronchus,6609,229410.0,47.2,28.808683143716493,Common (>=6/100k),Mitelman DB,71.0,-0.21378600794057334
+Prostate,3302,333830.0,123.2,9.89126201959081,Common (>=6/100k),Mitelman DB,68.0,-0.7290172996892287
+Breast,9934,321910.0,132.5,30.85955701904259,Common (>=6/100k),Mitelman DB,64.0,-0.30282544026822955

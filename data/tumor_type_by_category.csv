@@ -1,0 +1,77 @@
+Category,Tumor_Type
+Acute Lymphoblastic Leukemia (ALL),Blood
+Acute Myeloid Leukemia (AML),Blood
+Adenoid Cystic Carcinoma,Solid
+Adrenocortical Carcinoma,Solid
+Adult-type Granulosa Cell Tumor of the Ovary,Solid
+Anaplastic Large Cell Lymphoma (ALCL),Blood
+Bones and Joints,Solid
+Brain and Other Nervous System,Solid
+Breast,Solid
+Burkitt Lymphoma,Blood
+CIC-rearranged Sarcoma,Solid
+Cervix Uteri,Solid
+Chondrosarcoma,Solid
+Chromophobe Renal Cell Carcinoma,Solid
+Chronic Lymphocytic Leukemia (CLL),Blood
+Chronic Myeloid Leukemia (CML),Blood
+Clear Cell Renal Cell Carcinoma,Solid
+Colon and Rectum,Solid
+Cutaneous T-Cell Lymphoma (Mycosis Fungoides/Sezary),Blood
+Desmoplastic Small Round Cell Tumor (DSRCT),Solid
+Diffuse Large B-Cell Lymphoma (DLBCL),Blood
+Endometrial Carcinoma,Solid
+Epitheloid Hemangioendothelioma (EHE),Solid
+Esophagus,Solid
+Ewing Sarcoma,Solid
+Fibrolamellar Carcinoma (FLC),Solid
+Follicular Lymphoma,Blood
+Gallbladder and Other Biliary,Solid
+Glioblastoma (GBM),Solid
+Hepatoblastoma,Solid
+High-Grade Serous Ovarian Cancer (HGSOC),Solid
+Hodgkin Lymphoma,Blood
+Intrahepatic Cholangiocarcinoma (ICC),Solid
+Kidney and Renal Pelvis,Solid
+Leiomyosarcoma (LMS),Solid
+Liposarcoma (LIPO),Solid
+Liver and Intrahepatic Bile Duct,Solid
+Low-Grade Appendiceal Mucinous Neoplasm (LAMN),Solid
+Lung and Bronchus,Solid
+Malignant Peripheral Nerve Sheath Tumor (MPNST),Solid
+Mantle Cell Lymphoma,Blood
+Melanoma of the Skin,Solid
+"Melanoma, Eye (Uveal)",Solid
+Mesothelioma,Solid
+Multiple Myeloma,Blood
+Myelodysplastic Syndrome (MDS),Blood
+Myeloproliferative Neoplasm (MPN),Blood
+Myoepithelial Carcinoma,Solid
+Nasopharynx,Solid
+Neuroblastoma,Solid
+Oral Cavity and Pharynx,Solid
+Osteosarcoma,Solid
+Ovarian Sex Cord-Stromal Tumor (non-GCT),Solid
+Ovary,Solid
+Pancreas,Solid
+Pancreatic Neuroendocrine Tumor (pNET),Solid
+Papillary Renal Cell Carcinoma,Solid
+Peripheral T-Cell Lymphoma,Blood
+Pleomorphic Sarcoma,Solid
+Pleomorphic Xanthoastrocytoma (PXA),Solid
+Prostate,Solid
+Rhabdomyosarcoma,Solid
+Salivary Gland,Solid
+Small Intestine,Solid
+Soft Tissue including Heart,Solid
+Solitary Fibrous Tumor,Solid
+Squamous Cell Carcinoma (SCC),Solid
+Stomach,Solid
+Synovial Sarcoma,Solid
+Testis,Solid
+Thymoma,Solid
+Thyroid,Solid
+Urinary Bladder,Solid
+Uterine Carcinosarcoma,Solid
+Wilms Tumor,Solid
+Pheochromocytoma and Paraganglioma,Solid

@@ -1,0 +1,652 @@
+Tumor Morphology,Tumor Location,Count,Category
+Adenocarcinoma,Breast,9911,Breast
+Adenocarcinoma,Lung,3285,Lung and Bronchus
+Adenocarcinoma,Prostate,3280,Prostate
+Squamous cell carcinoma,Lung,2889,Lung and Bronchus
+Adenocarcinoma,Ovary,2640,Ovary
+Malignant melanoma,Skin,2545,Melanoma of the Skin
+Transitional cell carcinoma,Bladder,2237,Urinary Bladder
+Adenocarcinoma,Liver,1647,Liver and Intrahepatic Bile Duct
+Adenocarcinoma,Stomach,1608,Stomach
+"Mesenchymal tumor, NOS",Unknown site,1596,EXCLUDE
+Adenocarcinoma,"Uterus, corpus",1588,Endometrial Carcinoma
+"Astrocytoma, grade I-II",Brain,1515,Brain and Other Nervous System
+Acute lymphoblastic leukemia/lymphoblastic lymphoma,,1221,Acute Lymphoblastic Leukemia (ALL)
+"Astrocytoma, grade III-IV/Glioblastoma",Brain,1158,Brain and Other Nervous System
+Adenocarcinoma,Large intestine,1063,Colon and Rectum
+Adenocarcinoma,Kidney,1061,Kidney and Renal Pelvis
+Adenocarcinoma,Oesophagus,847,Esophagus
+Squamous cell carcinoma,Nasopharynx,840,Nasopharynx
+Squamous cell carcinoma,"Uterus, cervix",815,Cervix Uteri
+"Malignant epithelial tumor, special type","Uterus, corpus",692,Uterine Carcinosarcoma
+"Acute myeloid leukemia, NOS",,662,Acute Myeloid Leukemia (AML)
+Multiple myeloma,,544,Multiple Myeloma
+Adenocarcinoma,Adrenal,490,Adrenocortical Carcinoma
+Adenocarcinoma,Thyroid,450,Thyroid
+Adenocarcinoma,Pancreas,447,Pancreas
+Squamous cell carcinoma,Oral cavity,394,Oral Cavity and Pharynx
+"Chronic myeloid leukemia, aberrant translocation",,265,Chronic Myeloid Leukemia (CML)
+Squamous cell carcinoma,Unknown site,264,EXCLUDE
+Diffuse large B-cell lymphoma,,233,Diffuse Large B-Cell Lymphoma (DLBCL)
+Acute myeloblastic leukemia with maturation (FAB type M2),,201,Acute Myeloid Leukemia (AML)
+Adenocarcinoma,Gallbladder/Biliary system,190,Gallbladder and Other Biliary
+"Soft tissue tumor, special type",Soft tissue,188,Soft Tissue including Heart
+"Mature B-cell neoplasm, NOS",,176,EXCLUDE
+Mesothelioma,Lung,175,Mesothelioma
+Acute myelomonocytic leukemia (FAB type M4),,170,Acute Myeloid Leukemia (AML)
+"Carcinoma, NOS",Lung,170,Lung and Bronchus
+"Undifferentiated carcinoma, small cell",Lung,148,Lung and Bronchus
+Mesothelioma,Pleura,144,Mesothelioma
+"Germ cell tumor, NOS",Testis,142,Testis
+"Malignant epithelial tumor, special type",Adrenal,142,Adrenocortical Carcinoma
+Acute promyelocytic leukemia (FAB type M3),,134,Acute Myeloid Leukemia (AML)
+Acute myeloblastic leukemia without maturation (FAB type M1),,106,Acute Myeloid Leukemia (AML)
+"Melanocytic neoplasm, special type",Skin,101,Melanoma of the Skin
+"Embryonal nervous system tumor, special type",Adrenal,100,Neuroblastoma
+Acute monoblastic leukemia (FAB type M5),,90,Acute Myeloid Leukemia (AML)
+Chronic lymphocytic leukemia,,81,Chronic Lymphocytic Leukemia (CLL)
+Acute megakaryoblastic leukemia (FAB type M7),,77,Acute Myeloid Leukemia (AML)
+Acute myeloblastic leukemia with minimal differentiation (FAB type M0),,75,Acute Myeloid Leukemia (AML)
+Adenocarcinoma,Salivary gland,74,Salivary Gland
+"Glioma, NOS",Brain,73,Brain and Other Nervous System
+Bilineage or biphenotypic leukemia,,71,EXCLUDE
+Endometrial stromal sarcoma,"Uterus, corpus",65,EXCLUDE
+Undifferentiated round cell sarcoma,Soft tissue,62,Soft Tissue including Heart
+"Miscellaneous hematopoietic/lymphoid neoplasm, special type",,62,EXCLUDE
+Adenoma,Salivary gland,59,Salivary Gland
+"Astrocytoma, pilocytic/juvenile",Brain,57,Brain and Other Nervous System
+Inflammatory myofibroblastic tumor/myofibroblastic sarcoma,Soft tissue,57,Soft Tissue including Heart
+"Soft tissue tumor, NOS",Soft tissue,57,Soft Tissue including Heart
+Malignant melanoma,Eye,55,"Melanoma, Eye (Uveal)"
+"Neuroglial neoplasm, special type",Brain,54,Brain and Other Nervous System
+Acute monoblastic leukemia without differentiation (FAB type M5a),,53,Acute Myeloid Leukemia (AML)
+"Malignant soft tissue tumor, NOS",Soft tissue,53,Soft Tissue including Heart
+"Osteosarcoma, NOS",Skeleton,53,Osteosarcoma
+"Myeloproliferative neoplasm, NOS",,49,Myeloproliferative Neoplasm (MPN)
+"Fibroblastic/myofibroblastic tumor, special type",Soft tissue,49,Soft Tissue including Heart
+Ependymoma,Brain,49,Brain and Other Nervous System
+Follicular lymphoma,,47,Follicular Lymphoma
+"Benign epithelial tumor, special type",Thyroid,47,Thyroid
+"Mesenchymal tumor, special type",Soft tissue,46,Soft Tissue including Heart
+"Chronic myeloid leukemia, t(9;22)",,44,Chronic Myeloid Leukemia (CML)
+Primitive neuroectodermal tumor/Medulloblastoma,Brain,44,Brain and Other Nervous System
+Nonneoplastic epithelial disorder/lesion,Lung,42,Lung and Bronchus
+Aneurysmal bone cyst,Skeleton,42,Bones and Joints
+"Anaplastic large cell lymphoma, systemic type",,41,Anaplastic Large Cell Lymphoma (ALCL)
+Nonneoplastic hematologic disorder/lesion,,40,EXCLUDE
+Acute monoblastic leukemia with differentiation (FAB type M5b),,39,Acute Myeloid Leukemia (AML)
+Acute erythroleukemia (FAB type M6),,39,Acute Myeloid Leukemia (AML)
+Mycosis fungoides/Sézary syndrome,,39,Cutaneous T-Cell Lymphoma (Mycosis Fungoides/Sezary)
+Adenoid cystic carcinoma,Salivary gland,37,Salivary Gland
+Spindle cell/sclerosing rhabdomyosarcoma,Soft tissue,34,Rhabdomyosarcoma
+Chronic eosinophilic leukemia/hypereosinophilic syndrome,,34,Myeloproliferative Neoplasm (MPN)
+Meningioma,Brain,34,Brain and Other Nervous System
+Alveolar rhabdomyosarcoma,Soft tissue,33,Rhabdomyosarcoma
+Benign fibrous histiocytoma,Soft tissue,33,Soft Tissue including Heart
+Ewing sarcoma,Skeleton,32,Ewing Sarcoma
+Chronic myelomonocytic leukemia,,32,Myeloproliferative Neoplasm (MPN)
+Adenocarcinoma,Nasopharynx,32,Nasopharynx
+Burkitt lymphoma/leukemia,,31,Burkitt Lymphoma
+"Myelodysplastic syndrome, NOS",,31,Myelodysplastic Syndrome (MDS)
+Myoepithelioma/myoepithelial carcinoma/mixed tumor,Soft tissue,30,Myoepithelial Carcinoma
+Lipoblastoma,Soft tissue,29,Soft Tissue including Heart
+Inflammatory myofibroblastic tumor/myofibroblastic sarcoma,"Uterus, corpus",29,EXCLUDE
+"Mesenchymal tumor, special type","Uterus, corpus",28,EXCLUDE
+PEComa,Soft tissue,27,Soft Tissue including Heart
+"Benign epithelial tumor, special type",Skin,25,EXCLUDE
+Nodular fasciitis,Soft tissue,25,Soft Tissue including Heart
+"Malignant epithelial tumor, special type",Salivary gland,25,Salivary Gland
+Neuroblastoma,Adrenal,25,Neuroblastoma
+Fibrosarcoma,Soft tissue,24,Soft Tissue including Heart
+"Peripheral T-cell lymphoma, unspecified",,23,Peripheral T-Cell Lymphoma
+Leiomyoma,"Uterus, corpus",23,EXCLUDE
+Ewing sarcoma,Soft tissue,22,Ewing Sarcoma
+Ossifying fibromyxoid tumor,Soft tissue,22,Soft Tissue including Heart
+"Osteogenic/bone tumor, special type",Skeleton,22,Bones and Joints
+Benign nevus,Skin,22,EXCLUDE
+Angiosarcoma,Soft tissue,22,Soft Tissue including Heart
+Mantle cell lymphoma,,21,Mantle Cell Lymphoma
+Dermatofibrosarcoma protuberans/Bednar tumor/giant cell fibroblastoma,Soft tissue,20,Soft Tissue including Heart
+Synovial sarcoma,Soft tissue,20,Synovial Sarcoma
+Sclerosing epithelioid fibrosarcoma,Soft tissue,20,Soft Tissue including Heart
+"Rhabdomyosarcoma, NOS",Soft tissue,20,Rhabdomyosarcoma
+"Carcinoma, NOS",Stomach,19,Stomach
+Refractory anemia with excess blasts-2,,18,Myelodysplastic Syndrome (MDS)
+Oligodendroglioma,Brain,18,Brain and Other Nervous System
+Embryonal rhabdomyosarcoma,Soft tissue,18,Rhabdomyosarcoma
+Atypical chronic myeloid leukemia,,17,Myeloproliferative Neoplasm (MPN)
+"Myelodysplastic/myeloproliferative neoplasm, NOS",,17,EXCLUDE
+Malignant peripheral nerve sheath tumor/Triton,Soft tissue,17,Soft Tissue including Heart
+Leiomyosarcoma,Soft tissue,17,Soft Tissue including Heart
+Nonneoplastic epithelial disorder/lesion,Thyroid,17,Thyroid
+"Mesenchymal tumor, special type",Brain,16,Brain and Other Nervous System
+"Vascular and perivascular tumor, special type",Soft tissue,16,Soft Tissue including Heart
+Schwannoma,Soft tissue,16,Soft Tissue including Heart
+Leiomyosarcoma,"Uterus, corpus",16,EXCLUDE
+Fibroma of tendon sheath,Soft tissue,15,Soft Tissue including Heart
+Atypical lipomatous tumor/atypical lipoma/well-differentiated liposarcoma,Soft tissue,15,Soft Tissue including Heart
+Nonneoplastic hematologic disorder/lesion,Lymph node,15,EXCLUDE
+"Chondrosarcoma, myxoid",Soft tissue,14,Soft Tissue including Heart
+Lipoma,Soft tissue,14,Soft Tissue including Heart
+Undifferentiated sarcoma,Soft tissue,14,Soft Tissue including Heart
+Localized giant cell tumor of tendon sheath,Soft tissue,14,Soft Tissue including Heart
+Nonneoplastic epithelial disorder/lesion,Bladder,14,Urinary Bladder
+Undifferentiated pleomorphic sarcoma,Soft tissue,14,Soft Tissue including Heart
+Extranodal marginal zone B-cell lymphoma,Stomach,13,Stomach
+Ewing sarcoma,Unknown site,13,Ewing Sarcoma
+Pseudomyogenic hemangioendothelioma,Soft tissue,13,Soft Tissue including Heart
+"Malignant epithelial tumor, special type",Skin,13,EXCLUDE
+"Liposarcoma, dedifferentiated",Soft tissue,13,Soft Tissue including Heart
+"Mesenchymal tumor, special type",Skeleton,13,Bones and Joints
+"Soft tissue tumor, special type",Skin,13,EXCLUDE
+"Malignant epithelial tumor, special type",Lung,13,Lung and Bronchus
+"Malignant epithelial tumor, special type",Oesophagus,13,Esophagus
+Adenocarcinoma,Oral cavity,13,Oral Cavity and Pharynx
+"Carcinoma, NOS",Large intestine,13,Colon and Rectum
+Nonneoplastic epithelial disorder/lesion,Skin,13,EXCLUDE
+"Mesenchymal tumor, special type",Nasal cavity/Paranasal sinuses,12,Nasal Cavity and Paranasal Sinuses
+Adenosquamous carcinoma,Lung,12,Lung and Bronchus
+Nonneoplastic epithelial disorder/lesion,Gallbladder/Biliary system,12,Gallbladder and Other Biliary
+"Carcinoma, NOS",Breast,12,Breast
+"Liposarcoma, myxoid/round cell",Soft tissue,11,Soft Tissue including Heart
+Angiofibroma,Soft tissue,11,Soft Tissue including Heart
+"Vascular and perivascular tumor, NOS",Soft tissue,11,Soft Tissue including Heart
+Acute undifferentiated leukemia,,11,Acute Myeloid Leukemia (AML)
+Nonneoplastic epithelial disorder/lesion,Testis,11,Testis
+Adenocarcinoma,Nasal cavity/Paranasal sinuses,11,Nasal Cavity and Paranasal Sinuses
+Low-grade fibromyxoid sarcoma,Soft tissue,10,Soft Tissue including Heart
+Myoepithelioma/myoepithelial carcinoma/mixed tumor,Skeleton,10,Myoepithelial Carcinoma
+Mesoblastic nephroma,Kidney,10,Kidney and Renal Pelvis
+"Embryonal nervous system tumor, special type",Brain,10,Brain and Other Nervous System
+"Anaplastic large cell lymphoma, cutaneous type",,10,Anaplastic Large Cell Lymphoma (ALCL)
+"Malignant epithelial tumor, special type",Liver,10,Liver and Intrahepatic Bile Duct
+Myxofibrosarcoma,Soft tissue,10,Soft Tissue including Heart
+Nonneoplastic epithelial disorder/lesion,Oesophagus,10,Esophagus
+"Astrocytoma, NOS",Brain,10,Brain and Other Nervous System
+Refractory anemia with excess blasts-1,,10,Myelodysplastic Syndrome (MDS)
+"Hodgkin disease, NOS",,10,Hodgkin Lymphoma
+Inflammatory myofibroblastic tumor/myofibroblastic sarcoma,Intraabdominal,9,EXCLUDE
+Extranodal marginal zone B-cell lymphoma,Eye,9,EXCLUDE
+Angiomatoid fibrous histiocytoma,Soft tissue,9,Soft Tissue including Heart
+T-prolymphocytic leukemia,,9,EXCLUDE
+Clear cell sarcoma,Soft tissue,9,Soft Tissue including Heart
+B-prolymphocytic leukemia,,9,EXCLUDE
+Plasma cell leukemia,,9,EXCLUDE
+Histiocytic sarcoma/malignant histiocytosis,,9,EXCLUDE
+"Malignant epithelial tumor, special type",Pancreas,9,Pancreas
+Mesothelioma,Peritoneum,9,Mesothelioma
+"Carcinoma, NOS",Gallbladder/Biliary system,9,Gallbladder and Other Biliary
+Undifferentiated round cell sarcoma,Skeleton,8,Bones and Joints
+Extranodal marginal zone B-cell lymphoma,Lung,8,Lung and Bronchus
+Solitary fibrous tumor,Soft tissue,8,Solitary Fibrous Tumor
+Squamous cell carcinoma,Nasal cavity/Paranasal sinuses,8,Nasal Cavity and Paranasal Sinuses
+Clear cell sarcoma,Kidney,8,Kidney and Renal Pelvis
+"Vascular and perivascular tumor, special type",Skeleton,8,Bones and Joints
+Inflammatory myofibroblastic tumor/myofibroblastic sarcoma,Intrathoracal,8,EXCLUDE
+Splenic marginal zone B-cell lymphoma,,8,EXCLUDE
+"Embryonal nervous system tumor, NOS",Brain,8,Brain and Other Nervous System
+Inflammatory myofibroblastic tumor/myofibroblastic sarcoma,Bladder,8,Urinary Bladder
+"Fibroblastic/myofibroblastic tumor, NOS",Soft tissue,8,Soft Tissue including Heart
+Nonneoplastic epithelial disorder/lesion,"Uterus, corpus",8,EXCLUDE
+"Carcinoma, NOS",Salivary gland,8,Salivary Gland
+Squamous cell carcinoma,Oro- and hypopharynx,8,Oral Cavity and Pharynx
+"Acute myeloid leukemia, special type",,7,Acute Myeloid Leukemia (AML)
+Dendritic cell neoplasm,,7,EXCLUDE
+Monoclonal gammopathy of undetermined significance,,7,EXCLUDE
+Extranodal marginal zone B-cell lymphoma,Skin,7,EXCLUDE
+Schwannoma,Brain,7,Brain and Other Nervous System
+"Soft tissue tumor, special type",Lung,7,Lung and Bronchus
+Leiomyoma,Testis,7,Testis
+Juvenile myelomonocytic leukemia,,7,EXCLUDE
+Refractory anemia with ringed sideroblasts,,7,Myelodysplastic Syndrome (MDS)
+Mediastinal large B-cell lymphoma,,7,EXCLUDE
+Epithelioid hemangioendothelioma,Soft tissue,6,Soft Tissue including Heart
+"Malignant epithelial tumor, special type",Prostate,6,Prostate
+Fibroma,Soft tissue,6,Soft Tissue including Heart
+"Mesenchymal tumor, special type",Stomach,6,Stomach
+Mastocytosis,,6,EXCLUDE
+Adenoma,Thyroid,6,Thyroid
+"Malignant epithelial tumor, special type",Gallbladder/Biliary system,6,Gallbladder and Other Biliary
+"Mesenchymal tumor, special type",Kidney,6,Kidney and Renal Pelvis
+Myoepithelioma/myoepithelial carcinoma/mixed tumor,Salivary gland,6,Myoepithelial Carcinoma
+Extranodal marginal zone B-cell lymphoma,Salivary gland,6,Salivary Gland
+Epithelioid hemangioendothelioma,Skeleton,6,Bones and Joints
+Squamous cell carcinoma,Oesophagus,6,Esophagus
+Desmoplastic small round cell tumor,Soft tissue,6,Soft Tissue including Heart
+Mucoepidermoid carcinoma,Salivary gland,6,Salivary Gland
+Chondromyxoid fibroma,Skeleton,6,Bones and Joints
+Alveolar soft part sarcoma,Soft tissue,6,Soft Tissue including Heart
+Osteoblastoma,Skeleton,6,Bones and Joints
+Gonadal stromal cell tumors,Ovary,6,Ovary
+Gastrointestinal stromal tumor,Stomach,6,Stomach
+"Carcinoma, NOS",Liver,6,Liver and Intrahepatic Bile Duct
+Desmoplastic small round cell tumor,Intraabdominal,5,EXCLUDE
+Pseudomyogenic hemangioendothelioma,Skeleton,5,Bones and Joints
+"Mesenchymal tumor, special type",Lung,5,Lung and Bronchus
+Adenoma,Large intestine,5,Colon and Rectum
+"Benign epithelial tumor, special type",Salivary gland,5,Salivary Gland
+Giant cell tumor of bone,Skeleton,5,Bones and Joints
+Gonadal stromal cell tumors,Testis,5,Testis
+"Malignant epithelial tumor, special type",Skeleton,5,Bones and Joints
+"Myeloproliferative neoplasm, special type",,5,Myeloproliferative Neoplasm (MPN)
+Myxoinflammatory fibroblastic sarcoma,Soft tissue,5,Soft Tissue including Heart
+Nonneoplastic epithelial disorder/lesion,Prostate,5,Prostate
+"Mature T- and NK-cell neoplasm, NOS",,5,EXCLUDE
+Adenocarcinoma,Bladder,5,Urinary Bladder
+Epithelioid sarcoma,Soft tissue,5,Soft Tissue including Heart
+"Hodgkin disease, nodular sclerosis",,5,Hodgkin Lymphoma
+Malignant melanoma,Unknown site,5,EXCLUDE
+Refractory anemia with excess of blasts (FAB),,5,Myelodysplastic Syndrome (MDS)
+Nonneoplastic epithelial disorder/lesion,Adrenal,5,Adrenocortical Carcinoma
+Nodal marginal zone B-cell lymphoma,,5,EXCLUDE
+Diffuse-type giant cell tumor,Soft tissue,5,Soft Tissue including Heart
+Solitary fibrous tumor,Brain,4,Solitary Fibrous Tumor
+"Neuroglial neoplasm, special type",Spinal cord,4,Brain and Other Nervous System
+"Mature T- and NK-cell neoplasm, special type",,4,EXCLUDE
+Fibrosarcoma,"Uterus, corpus",4,EXCLUDE
+Synovial sarcoma,Lung,4,Synovial Sarcoma
+Synovial sarcoma,Kidney,4,Synovial Sarcoma
+Adenoid cystic carcinoma,Breast,4,Breast
+Spindle cell/sclerosing rhabdomyosarcoma,Skeleton,4,Rhabdomyosarcoma
+"Hodgkin disease, lymphocyte predominance",,4,Hodgkin Lymphoma
+Extranodal marginal zone B-cell lymphoma,Thyroid,4,Thyroid
+Hairy cell leukemia,,4,EXCLUDE
+Extranodal marginal zone B-cell lymphoma,Unknown site,4,EXCLUDE
+Acinic cell carcinoma,Salivary gland,4,Salivary Gland
+"Rhabdomyosarcoma, NOS",Skeleton,4,Rhabdomyosarcoma
+Ewing sarcoma,Kidney,4,Ewing Sarcoma
+Angiomatoid fibrous histiocytoma,Brain,4,Brain and Other Nervous System
+Clear cell sarcoma,Small intestine,4,Small Intestine
+Clear cell sarcoma,Large intestine,4,Colon and Rectum
+Squamous cell carcinoma,Intrathoracal,4,EXCLUDE
+"Nevus, NOS",Skin,4,EXCLUDE
+Squamous cell carcinoma,Salivary gland,4,Salivary Gland
+"Malignant epithelial tumor, special type",Kidney,4,Kidney and Renal Pelvis
+Angioimmunoblastic T-cell lymphoma,,4,EXCLUDE
+"Malignant soft tissue tumor, NOS","Uterus, corpus",4,EXCLUDE
+"Fibroblastic/myofibroblastic tumor, special type","Uterus, corpus",4,EXCLUDE
+"Germ cell tumor, special type",Ovary,4,Ovary
+"Benign epithelial tumor, NOS",Thyroid,4,Thyroid
+Idiopathic myelofibrosis,,4,Myeloproliferative Neoplasm (MPN)
+Mesothelioma,Soft tissue,4,Mesothelioma
+"Carcinoma, NOS",Prostate,4,Prostate
+Superficial fibromatosis,Soft tissue,4,Soft Tissue including Heart
+"Carcinoma, NOS",,4,EXCLUDE
+Adult T-cell lymphoma/leukemia (HTLV-1+),,4,EXCLUDE
+"Carcinoma, NOS",Oesophagus,4,Esophagus
+Solitary fibrous tumor,Pleura,3,Solitary Fibrous Tumor
+Desmoplastic small round cell tumor,Intrathoracal,3,EXCLUDE
+Chondroid lipoma,Soft tissue,3,Soft Tissue including Heart
+"Benign epithelial tumor, special type",Thymus,3,EXCLUDE
+Benign fibrous histiocytoma,Skin,3,EXCLUDE
+"Soft tissue tumor, special type",Tongue,3,Oral Cavity and Pharynx
+Squamous cell carcinoma,Thyroid,3,Thyroid
+"Mesenchymal tumor, special type",Large intestine,3,Colon and Rectum
+"Hodgkin disease, mixed cellularity",,3,Hodgkin Lymphoma
+Chondroid hamartoma,Lung,3,Lung and Bronchus
+"Chondrosarcoma, mesenchymal",Soft tissue,3,Soft Tissue including Heart
+Undifferentiated round cell sarcoma,Brain,3,Brain and Other Nervous System
+Undifferentiated carcinoma,Intrathoracal,3,EXCLUDE
+Acute eosinophilic leukemia,,3,Acute Myeloid Leukemia (AML)
+Ependymoma,Spinal cord,3,Brain and Other Nervous System
+"Liposarcoma, NOS",Soft tissue,3,Soft Tissue including Heart
+Squamous cell carcinoma,Vagina,3,EXCLUDE
+"Cartilage tumor, special type",Soft tissue,3,Soft Tissue including Heart
+Pleomorphic rhabdomyosarcoma,Soft tissue,3,Rhabdomyosarcoma
+"Mesenchymal tumor, special type","Uterus, cervix",3,Cervix Uteri
+Fibrosarcoma,"Uterus, cervix",3,Cervix Uteri
+Inflammatory myofibroblastic tumor/myofibroblastic sarcoma,Oral cavity,3,Oral Cavity and Pharynx
+Undifferentiated carcinoma,Lung,3,Lung and Bronchus
+Adenosquamous carcinoma,Prostate,3,Prostate
+Inflammatory myofibroblastic tumor/myofibroblastic sarcoma,Larynx,3,EXCLUDE
+Carcinoid tumor,Pancreas,3,Pancreas
+Adenocarcinoma,Fallopian tube,3,EXCLUDE
+Diffuse large B-cell lymphoma,Brain,3,Diffuse Large B-Cell Lymphoma (DLBCL)
+Undifferentiated carcinoma,Thyroid,3,Thyroid
+"Muscle tumor, special type",Soft tissue,3,Soft Tissue including Heart
+"Osteogenic/bone tumor, NOS",Skeleton,3,Bones and Joints
+Epithelioid sarcoma,Ovary,3,Ovary
+"Benign epithelial tumor, special type",Soft tissue,3,Soft Tissue including Heart
+"Carcinoma, NOS",Ovary,3,Ovary
+Pericytoma,Soft tissue,3,Soft Tissue including Heart
+"Mesenchymal tumor, special type",Ovary,3,Ovary
+Gastrointestinal stromal tumor,Small intestine,3,Small Intestine
+"Undifferentiated carcinoma, large cell",Lung,3,Lung and Bronchus
+"Soft tissue tumor, special type",,3,EXCLUDE
+Refractory anemia,,3,Myelodysplastic Syndrome (MDS)
+"Mesenchymal tumor, special type",,3,EXCLUDE
+"Mesenchymal tumor, special type",Peritoneum,3,EXCLUDE
+"Mesenchymal tumor, special type",Intraabdominal,3,EXCLUDE
+Histiocytic sarcoma/malignant histiocytosis,Brain,3,Brain and Other Nervous System
+"Melanocytic neoplasm, special type",Soft tissue,3,Soft Tissue including Heart
+Wilms tumor,Kidney,3,Wilms Tumor
+"Mesenchymal tumor, NOS",Small intestine,3,Small Intestine
+Osteoid osteoma,Skeleton,3,Bones and Joints
+Polycythemia vera,,3,Myeloproliferative Neoplasm (MPN)
+"Mesenchymal tumor, NOS",Brain,3,Brain and Other Nervous System
+"Vascular and perivascular tumor, special type",Lung,2,Lung and Bronchus
+"Soft tissue tumor, special type",Thymus,2,EXCLUDE
+Synovial sarcoma,Vagina,2,Synovial Sarcoma
+Adenocarcinoma,Small intestine,2,Small Intestine
+Solitary fibrous tumor,Spinal cord,2,Solitary Fibrous Tumor
+Solitary fibrous tumor,Lung,2,Solitary Fibrous Tumor
+Solitary fibrous tumor,Liver,2,Solitary Fibrous Tumor
+Solitary fibrous tumor,Kidney,2,Solitary Fibrous Tumor
+Solitary fibrous tumor,Intraabdominal,2,Solitary Fibrous Tumor
+"Benign epithelial tumor, special type",Kidney,2,Kidney and Renal Pelvis
+Lymphoplasmacytic lymphoma,,2,EXCLUDE
+"Chondrosarcoma, mesenchymal",Skeleton,2,Bones and Joints
+Desmoplastic small round cell tumor,Unknown site,2,EXCLUDE
+Desmoplastic small round cell tumor,Brain,2,Brain and Other Nervous System
+Ewing sarcoma,Vagina,2,Ewing Sarcoma
+Ewing sarcoma,Pancreas,2,Ewing Sarcoma
+Ewing sarcoma,Lung,2,Ewing Sarcoma
+Ewing sarcoma,Brain,2,Ewing Sarcoma
+"Embryonal nervous system tumor, special type",Nasal cavity/Paranasal sinuses,2,Nasal Cavity and Paranasal Sinuses
+"Malignant epithelial tumor, special type",Teeth,2,EXCLUDE
+"Malignant epithelial tumor, special type",Breast,2,Breast
+Warthin tumor,Salivary gland,2,Salivary Gland
+Mucoepidermoid carcinoma,Thyroid,2,Thyroid
+Mucoepidermoid carcinoma,Oral cavity,2,Oral Cavity and Pharynx
+Mucoepidermoid carcinoma,Lung,2,Lung and Bronchus
+Dermatofibrosarcoma protuberans/Bednar tumor/giant cell fibroblastoma,Vagina,2,EXCLUDE
+Undifferentiated carcinoma,Nasal cavity/Paranasal sinuses,2,Nasal Cavity and Paranasal Sinuses
+Extranodal marginal zone B-cell lymphoma,Small intestine,2,Small Intestine
+Extranodal marginal zone B-cell lymphoma,Large intestine,2,Colon and Rectum
+Pericytoma,Stomach,2,Stomach
+Pericytoma,Skeleton,2,Bones and Joints
+Pericytoma,Ovary,2,Ovary
+Epithelioid hemangioendothelioma,Heart,2,Soft Tissue including Heart
+"Melanocytic neoplasm, special type",,2,EXCLUDE
+"Malignant soft tissue tumor, NOS","Uterus, cervix",2,Cervix Uteri
+"Mesenchymal tumor, special type",Small intestine,2,Small Intestine
+Inflammatory myofibroblastic tumor/myofibroblastic sarcoma,Oro- and hypopharynx,2,Oral Cavity and Pharynx
+"Rhabdomyosarcoma, NOS",,2,Rhabdomyosarcoma
+"Mature T- and NK-cell neoplasm, special type",Skin,2,EXCLUDE
+Mesothelioma,Ovary,2,Mesothelioma
+Synovial sarcoma,Prostate,2,Synovial Sarcoma
+Synovial sarcoma,Intraabdominal,2,Synovial Sarcoma
+Undifferentiated round cell sarcoma,Kidney,2,Kidney and Renal Pelvis
+Malignant melanoma,Lung,2,Lung and Bronchus
+"Germ cell tumor, special type",Testis,2,Testis
+Nonneoplastic epithelial disorder/lesion,Large intestine,2,Colon and Rectum
+Nonneoplastic epithelial disorder/lesion,Pancreas,2,Pancreas
+Acinic cell carcinoma,Pancreas,2,Pancreas
+"Mesenchymal tumor, special type",Pancreas,2,Pancreas
+Nonneoplastic epithelial disorder/lesion,Salivary gland,2,Salivary Gland
+Adenocarcinoma,Parathyroid,2,EXCLUDE
+"Soft tissue tumor, special type",Heart,2,Soft Tissue including Heart
+"Malignant epithelial tumor, special type",Nasal cavity/Paranasal sinuses,2,Nasal Cavity and Paranasal Sinuses
+"Soft tissue tumor, special type","Uterus, cervix",2,Cervix Uteri
+"Muscle tumor, special type","Uterus, corpus",2,EXCLUDE
+"Malignant epithelial tumor, special type",Intrathoracal,2,EXCLUDE
+Merkel cell carcinoma,Skin,2,EXCLUDE
+Transitional cell carcinoma,Kidney,2,Kidney and Renal Pelvis
+Glomus tumor,Soft tissue,2,Soft Tissue including Heart
+"Mesenchymal tumor, NOS",Pleura,2,EXCLUDE
+"Astrocytoma, grade III-IV/Glioblastoma",,2,EXCLUDE
+"Malignant epithelial tumor, special type",Ovary,2,Ovary
+Undifferentiated round cell sarcoma,Ovary,2,Ovary
+Gastrointestinal stromal tumor,Oesophagus,2,Esophagus
+"Malignant epithelial tumor, special type",Pleura,2,EXCLUDE
+Refractory cytopenia with multilineage dysplasia,,2,Myelodysplastic Syndrome (MDS)
+Essential thrombocythemia,,2,Myeloproliferative Neoplasm (MPN)
+Chronic neutrophilic leukemia,,2,Myeloproliferative Neoplasm (MPN)
+"Plasma cell neoplasm, special type",,2,EXCLUDE
+"Carcinoma, NOS",Thyroid,2,Thyroid
+Osteochondroma,Skeleton,2,Bones and Joints
+"Adipocytic tumor, special type",Soft tissue,2,Soft Tissue including Heart
+"Soft tissue tumor, special type",Kidney,2,Kidney and Renal Pelvis
+Undifferentiated sarcoma,"Uterus, corpus",2,EXCLUDE
+Hemangioma/lymphangioma,Soft tissue,2,Soft Tissue including Heart
+Histiocytic sarcoma/malignant histiocytosis,Skin,2,EXCLUDE
+"Malignant epithelial tumor, special type",Soft tissue,2,Soft Tissue including Heart
+Ependymoma,,2,EXCLUDE
+Synovial chondromatosis,Soft tissue,2,Soft Tissue including Heart
+"Mesenchymal tumor, special type",Bladder,2,Urinary Bladder
+"Chondrosarcoma, NOS",Skeleton,2,Bones and Joints
+"Carcinoma, NOS","Uterus, corpus",2,EXCLUDE
+Gastrointestinal stromal tumor,Soft tissue,2,Soft Tissue including Heart
+Desmoplastic small round cell tumor,Skeleton,2,Bones and Joints
+"Mesenchymal tumor, NOS","Uterus, corpus",2,EXCLUDE
+"Soft tissue tumor, special type",Nasal cavity/Paranasal sinuses,2,Nasal Cavity and Paranasal Sinuses
+Carcinoid tumor,Lung,2,Lung and Bronchus
+Squamous cell carcinoma,Skin,2,EXCLUDE
+Nonneoplastic hematologic disorder/lesion,Spleen,2,EXCLUDE
+Mucoepidermoid carcinoma,Breast,2,Breast
+"Malignant epithelial tumor, special type",Stomach,2,Stomach
+"Carcinoma, NOS",Kidney,2,Kidney and Renal Pelvis
+"Malignant epithelial tumor, special type",Intraabdominal,1,EXCLUDE
+"Muscle tumor, special type",Skeleton,1,Bones and Joints
+Nonneoplastic epithelial disorder/lesion,Breast,1,Breast
+"Astrocytoma, grade III-IV/Glioblastoma",Pineal body,1,Brain and Other Nervous System
+Myxofibrosarcoma,Skeleton,1,Bones and Joints
+Myxofibrosarcoma,,1,EXCLUDE
+Malignant melanoma,Vagina,1,EXCLUDE
+Malignant melanoma,Large intestine,1,Colon and Rectum
+Dendritic cell neoplasm,Soft tissue,1,Soft Tissue including Heart
+Squamous cell carcinoma,"Uterus, corpus",1,EXCLUDE
+"Mesenchymal tumor, NOS","Uterus, cervix",1,Cervix Uteri
+"Vascular and perivascular tumor, special type",Skin,1,EXCLUDE
+Squamous cell carcinoma,Thymus,1,EXCLUDE
+"Undifferentiated carcinoma, large cell",Prostate,1,Prostate
+Hyperplasia,Prostate,1,Prostate
+"Soft tissue tumor, special type",Pancreas,1,Pancreas
+Chordoma,Skeleton,1,Bones and Joints
+Hemangioma/lymphangioma,Spleen,1,EXCLUDE
+"Carcinoma, NOS",Ureter,1,EXCLUDE
+Fibrosarcoma,Skeleton,1,Bones and Joints
+"Benign epithelial tumor, special type",Lung,1,Lung and Bronchus
+Synovial sarcoma,Small intestine,1,Synovial Sarcoma
+Synovial sarcoma,Oro- and hypopharynx,1,Synovial Sarcoma
+Synovial sarcoma,Intrathoracal,1,Synovial Sarcoma
+Synovial sarcoma,Heart,1,Synovial Sarcoma
+Synovial sarcoma,Fallopian tube,1,Synovial Sarcoma
+Undifferentiated round cell sarcoma,Pancreas,1,Pancreas
+"Malignant soft tissue tumor, NOS",Skin,1,EXCLUDE
+Carcinoma in situ,Lung,1,Lung and Bronchus
+Undifferentiated pleomorphic sarcoma,Oral cavity,1,Oral Cavity and Pharynx
+"Fibroblastic/myofibroblastic tumor, special type",Skeleton,1,Bones and Joints
+"Embryonal nervous system tumor, special type",Pineal body,1,Brain and Other Nervous System
+Neurofibroma,Soft tissue,1,Soft Tissue including Heart
+Pseudomyogenic hemangioendothelioma,Penis,1,EXCLUDE
+Inflammatory myofibroblastic tumor/myofibroblastic sarcoma,Fallopian tube,1,EXCLUDE
+Spindle cell/pleomorphic lipoma,Soft tissue,1,Soft Tissue including Heart
+Nonneoplastic epithelial disorder/lesion,Stomach,1,Stomach
+Inflammatory myofibroblastic tumor/myofibroblastic sarcoma,Ovary,1,Ovary
+"Mesenchymal tumor, special type",Oro- and hypopharynx,1,Oral Cavity and Pharynx
+Histiocytic sarcoma/malignant histiocytosis,Cerebellum,1,Brain and Other Nervous System
+"Mesenchymal tumor, NOS",Soft tissue,1,Soft Tissue including Heart
+Undifferentiated sarcoma,Lung,1,Lung and Bronchus
+"Germ cell tumor, NOS",Ovary,1,Ovary
+"Mesenchymal tumor, NOS",Intrathoracal,1,EXCLUDE
+Teratoma (mature and immature),Intrathoracal,1,EXCLUDE
+Spindle cell/sclerosing rhabdomyosarcoma,Bladder,1,Rhabdomyosarcoma
+Alveolar rhabdomyosarcoma,Bladder,1,Rhabdomyosarcoma
+"Osteosarcoma, NOS",Oesophagus,1,Osteosarcoma
+Adenoma,Breast,1,Breast
+Ossifying fibromyxoid tumor,Skeleton,1,Bones and Joints
+Leiomyosarcoma,"Uterus, cervix",1,Cervix Uteri
+"Astrocytoma, grade III-IV/Glioblastoma",Brain stem,1,Brain and Other Nervous System
+Nonneoplastic mesenchymal disorder/lesion,Soft tissue,1,Soft Tissue including Heart
+Teratoma (mature and immature),Ovary,1,Ovary
+"Rhabdomyosarcoma, NOS","Uterus, corpus",1,Rhabdomyosarcoma
+"Malignant epithelial tumor, special type",Thyroid,1,Thyroid
+Subcutaneous panniculitis-like T-cell lymphoma,,1,EXCLUDE
+Solitary fibrous tumor,"Uterus, cervix",1,Solitary Fibrous Tumor
+Solitary fibrous tumor,Urethra,1,Solitary Fibrous Tumor
+Solitary fibrous tumor,Testis,1,Solitary Fibrous Tumor
+Solitary fibrous tumor,Skeleton,1,Solitary Fibrous Tumor
+Solitary fibrous tumor,Salivary gland,1,Solitary Fibrous Tumor
+Solitary fibrous tumor,Pancreas,1,Solitary Fibrous Tumor
+Solitary fibrous tumor,Intrathoracal,1,Solitary Fibrous Tumor
+Solitary fibrous tumor,Bladder,1,Solitary Fibrous Tumor
+Solitary fibrous tumor,Adrenal,1,Solitary Fibrous Tumor
+"Fibroblastic/myofibroblastic tumor, special type",Lung,1,Lung and Bronchus
+Undifferentiated carcinoma,Fallopian tube,1,EXCLUDE
+"Neuroglial neoplasm, special type",Brain stem,1,Brain and Other Nervous System
+"Astrocytoma, grade I-II",Cerebellum,1,Brain and Other Nervous System
+Adenoid cystic carcinoma,Nasopharynx,1,Nasopharynx
+Acute basophilic leukemia,,1,Acute Myeloid Leukemia (AML)
+Undifferentiated carcinoma,Ovary,1,Ovary
+Undifferentiated sarcoma,Bladder,1,Urinary Bladder
+"Mesenchymal tumor, special type",Oesophagus,1,Esophagus
+"Mesenchymal tumor, special type",Heart,1,Soft Tissue including Heart
+Undifferentiated sarcoma,Penis,1,EXCLUDE
+Basal cell carcinoma,Prostate,1,Prostate
+Undifferentiated round cell sarcoma,,1,EXCLUDE
+"Mesenchymal tumor, special type",Vagina,1,EXCLUDE
+"Mesenchymal tumor, special type",Testis,1,Testis
+"Muscle tumor, special type",Vagina,1,EXCLUDE
+Leiomyoma,Vagina,1,EXCLUDE
+Undifferentiated pleomorphic sarcoma,Skeleton,1,Bones and Joints
+Primitive neuroectodermal tumor/Medulloblastoma,Soft tissue,1,Soft Tissue including Heart
+"Carcinoma, NOS",Intraabdominal,1,EXCLUDE
+"Acute myeloid leukemia, special type",Vagina,1,Acute Myeloid Leukemia (AML)
+Malignant peripheral nerve sheath tumor/Triton,Spinal cord,1,Brain and Other Nervous System
+"Chondrosarcoma, dedifferentiated",Soft tissue,1,Soft Tissue including Heart
+Post-transplant lymphoproliferative disorder,,1,EXCLUDE
+"Mesenchymal tumor, NOS",Skeleton,1,Bones and Joints
+Rhabdoid tumor,Brain,1,Brain and Other Nervous System
+"Astrocytoma, grade III-IV/Glioblastoma",Spinal cord,1,Brain and Other Nervous System
+"Fibroblastic/myofibroblastic tumor, special type",Skin,1,EXCLUDE
+Leiomyoma,Intraabdominal,1,EXCLUDE
+Endometrial stromal sarcoma,Soft tissue,1,Soft Tissue including Heart
+"Fibrohistiocytic tumor, special type",Soft tissue,1,Soft Tissue including Heart
+Primary effusion lymphoma,,1,EXCLUDE
+Plasmacytoma,,1,EXCLUDE
+"Mature B-cell neoplasm, special type",,1,EXCLUDE
+Extranodal marginal zone B-cell lymphoma,Liver,1,Liver and Intrahepatic Bile Duct
+Extranodal marginal zone B-cell lymphoma,,1,EXCLUDE
+Extranodal marginal zone B-cell lymphoma,Lymph node,1,EXCLUDE
+Primary amyloidosis,,1,EXCLUDE
+"Melanocytic neoplasm, special type",Vagina,1,EXCLUDE
+Lipoma,Intraabdominal,1,EXCLUDE
+Lipoma,Skeleton,1,Bones and Joints
+Chondroma,Soft tissue,1,Soft Tissue including Heart
+"Adipocytic tumor, NOS",Soft tissue,1,Soft Tissue including Heart
+"Mesenchymal tumor, NOS",Lung,1,Lung and Bronchus
+Desmoid-type fibromatosis,Soft tissue,1,Soft Tissue including Heart
+Adenocarcinoma,Thymus,1,EXCLUDE
+Epithelioid hemangioendothelioma,,1,EXCLUDE
+"Embryonal nervous system tumor, special type",Intraabdominal,1,Neuroblastoma
+Perineurioma,Soft tissue,1,Soft Tissue including Heart
+"Rhabdomyosarcoma, NOS",Skin,1,Rhabdomyosarcoma
+"Malignant soft tissue tumor, NOS",Nasopharynx,1,Nasopharynx
+"Liposarcoma, pleomorphic",Soft tissue,1,Soft Tissue including Heart
+"Liposarcoma, pleomorphic",Intraabdominal,1,EXCLUDE
+"Liposarcoma, myxoid/round cell",Oral cavity,1,Oral Cavity and Pharynx
+Low-grade fibromyxoid sarcoma,Lung,1,Lung and Bronchus
+Low-grade fibromyxoid sarcoma,Intraabdominal,1,EXCLUDE
+Leiomyoma,Small intestine,1,Small Intestine
+Leiomyoma,Oesophagus,1,Esophagus
+Mucoepidermoid carcinoma,Nasal cavity/Paranasal sinuses,1,Nasal Cavity and Paranasal Sinuses
+"Carcinoma, NOS",Oral cavity,1,Oral Cavity and Pharynx
+"Carcinoma, NOS",Nasal cavity/Paranasal sinuses,1,Nasal Cavity and Paranasal Sinuses
+"Carcinoma, NOS",Larynx,1,EXCLUDE
+"Astrocytoma, grade I-II",,1,EXCLUDE
+Adenosquamous carcinoma,Stomach,1,Stomach
+"Malignant epithelial tumor, special type",Eye,1,EXCLUDE
+"Soft tissue tumor, special type",Vagina,1,EXCLUDE
+"Soft tissue tumor, special type","Uterus, corpus",1,EXCLUDE
+"Soft tissue tumor, special type",Intraabdominal,1,EXCLUDE
+Desmoplastic small round cell tumor,Salivary gland,1,Salivary Gland
+Desmoplastic small round cell tumor,Nasal cavity/Paranasal sinuses,1,Nasal Cavity and Paranasal Sinuses
+Desmoplastic small round cell tumor,Lung,1,Lung and Bronchus
+Desmoplastic small round cell tumor,Kidney,1,Kidney and Renal Pelvis
+Leiomyoma,Soft tissue,1,Soft Tissue including Heart
+Undifferentiated sarcoma,Brain,1,Brain and Other Nervous System
+"Chondrosarcoma, myxoid",Skeleton,1,Bones and Joints
+"Vascular and perivascular tumor, NOS",Skin,1,EXCLUDE
+Hemangioma/lymphangioma,Skeleton,1,Bones and Joints
+Primitive neuroectodermal tumor/Medulloblastoma,Cerebellum,1,Brain and Other Nervous System
+Peripheral neuroepithelioma,Unknown site,1,EXCLUDE
+Neuroblastoma,Unknown site,1,Neuroblastoma
+Ewing sarcoma,Ureter,1,Ewing Sarcoma
+Ewing sarcoma,Salivary gland,1,Ewing Sarcoma
+Ewing sarcoma,Prostate,1,Ewing Sarcoma
+Ewing sarcoma,Ovary,1,Ewing Sarcoma
+Ewing sarcoma,Oral cavity,1,Ewing Sarcoma
+Ewing sarcoma,Nasopharynx,1,Ewing Sarcoma
+Ewing sarcoma,Large intestine,1,Ewing Sarcoma
+Ewing sarcoma,Intrathoracal,1,Ewing Sarcoma
+Ewing sarcoma,Breast,1,Ewing Sarcoma
+Ewing sarcoma,Adrenal,1,Ewing Sarcoma
+Ewing sarcoma,Intraabdominal,1,Ewing Sarcoma
+"Liposarcoma, myxoid/round cell",Lung,1,Lung and Bronchus
+"Embryonal nervous system tumor, NOS",Soft tissue,1,Soft Tissue including Heart
+Clear cell sarcoma,Skin,1,EXCLUDE
+Sclerosing epithelioid fibrosarcoma,Skeleton,1,Bones and Joints
+Sclerosing epithelioid fibrosarcoma,Lung,1,Lung and Bronchus
+"Osteosarcoma, small cell",Skeleton,1,Osteosarcoma
+Undifferentiated round cell sarcoma,Bladder,1,Urinary Bladder
+Adenocarcinoma,Tongue,1,Oral Cavity and Pharynx
+Adenocarcinoma,Larynx,1,EXCLUDE
+"Neuroglial neoplasm, special type",,1,EXCLUDE
+Mesothelioma,Intrathoracal,1,Mesothelioma
+"Malignant epithelial tumor, special type",Tongue,1,Oral Cavity and Pharynx
+Clear cell sarcoma,Unknown site,1,EXCLUDE
+Clear cell sarcoma,Stomach,1,Stomach
+"Osteosarcoma, NOS",Soft tissue,1,Osteosarcoma
+Gastrointestinal stromal tumor,Large intestine,1,Colon and Rectum
+Fibrosarcoma,Kidney,1,Kidney and Renal Pelvis
+Adenocarcinoma,Anus,1,EXCLUDE
+"Embryonal nervous system tumor, NOS",Large intestine,1,Colon and Rectum
+"Malignant soft tissue tumor, NOS",Testis,1,Testis
+"Soft tissue tumor, NOS",Ovary,1,Ovary
+Angiosarcoma,Lung,1,Lung and Bronchus
+Dermatofibrosarcoma protuberans/Bednar tumor/giant cell fibroblastoma,Skin,1,EXCLUDE
+Leiomyosarcoma,Small intestine,1,Small Intestine
+Adenosquamous carcinoma,Nasal cavity/Paranasal sinuses,1,Nasal Cavity and Paranasal Sinuses
+Inflammatory myofibroblastic tumor/myofibroblastic sarcoma,Brain,1,Brain and Other Nervous System
+Adenoma,Lung,1,Lung and Bronchus
+"Soft tissue tumor, special type",Salivary gland,1,Salivary Gland
+Nonneoplastic mesenchymal disorder/lesion,Heart,1,Soft Tissue including Heart
+Hepatoblastoma,Liver,1,Liver and Intrahepatic Bile Duct
+"Mesenchymal tumor, special type",Prostate,1,Prostate
+Mucoepidermoid carcinoma,"Uterus, cervix",1,Cervix Uteri
+Mucoepidermoid carcinoma,Skeleton,1,Bones and Joints
+Mucoepidermoid carcinoma,Oro- and hypopharynx,1,Oral Cavity and Pharynx
+Mucoepidermoid carcinoma,Nasopharynx,1,Nasopharynx
+Mucoepidermoid carcinoma,Eye,1,EXCLUDE
+Squamous cell carcinoma,Larynx,1,EXCLUDE
+Aneurysmal bone cyst,Soft tissue,1,Soft Tissue including Heart
+Dermatofibrosarcoma protuberans/Bednar tumor/giant cell fibroblastoma,Breast,1,Breast
+"Soft tissue tumor, NOS",,1,EXCLUDE
+Undifferentiated round cell sarcoma,Lung,1,Lung and Bronchus
+Undifferentiated carcinoma,Soft tissue,1,Soft Tissue including Heart
+"Malignant soft tissue tumor, NOS",Skeleton,1,Bones and Joints
+"Malignant soft tissue tumor, NOS",Spinal cord,1,Brain and Other Nervous System
+Undifferentiated round cell sarcoma,Spinal cord,1,Brain and Other Nervous System
+Aggressive NK-cell leukemia,,1,EXCLUDE
+Undifferentiated round cell sarcoma,Nasal cavity/Paranasal sinuses,1,Nasal Cavity and Paranasal Sinuses
+"Carcinoma, NOS",Unknown site,1,EXCLUDE
+Carcinoid tumor,Unknown site,1,EXCLUDE
+Gastrointestinal stromal tumor,Intraabdominal,1,EXCLUDE
+"Carcinoma, NOS","Uterus, cervix",1,Cervix Uteri
+Myolipoma,Soft tissue,1,Soft Tissue including Heart
+Adenocarcinoma,,1,EXCLUDE
+Undifferentiated carcinoma,Thymus,1,EXCLUDE
+Undifferentiated carcinoma,Larynx,1,EXCLUDE
+Squamous cell carcinoma,Eye,1,EXCLUDE
+Squamous cell carcinoma,Bladder,1,Urinary Bladder
+"Malignant epithelial tumor, special type",Large intestine,1,Colon and Rectum
+Malignant melanoma,Soft tissue,1,Soft Tissue including Heart
+Waldenström macroglobulinemia,,1,EXCLUDE
+Extranodal marginal zone B-cell lymphoma,Oral cavity,1,Oral Cavity and Pharynx
+Extranodal marginal zone B-cell lymphoma,Gallbladder/Biliary system,1,Gallbladder and Other Biliary
+Malignant melanoma,"Uterus, cervix",1,Cervix Uteri
+Undifferentiated sarcoma,Skeleton,1,Bones and Joints
+"Carcinoma, NOS",Adrenal,1,Adrenocortical Carcinoma
+Nonneoplastic epithelial disorder/lesion,Liver,1,Liver and Intrahepatic Bile Duct
+Nonneoplastic epithelial disorder/lesion,Kidney,1,Kidney and Renal Pelvis
+"Soft tissue tumor, special type",Unknown site,1,EXCLUDE
+"Soft tissue tumor, special type",Brain,1,Brain and Other Nervous System
+"Malignant soft tissue tumor, NOS",Brain,1,Brain and Other Nervous System
+Adenocarcinoma,Skin,1,EXCLUDE
+"Soft tissue tumor, NOS",Intraabdominal,1,EXCLUDE
+Adenocarcinoma,Oro- and hypopharynx,1,Oral Cavity and Pharynx
+Malignant melanoma,Oral cavity,1,Oral Cavity and Pharynx
+Undifferentiated carcinoma,Pancreas,1,Pancreas
+Nonneoplastic epithelial disorder/lesion,Ovary,1,Ovary
+Inflammatory myofibroblastic tumor/myofibroblastic sarcoma,Lung,1,Lung and Bronchus

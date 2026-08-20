@@ -1,0 +1,77 @@
+Category,Median_Age,Method,Source,Source_URL
+Neuroblastoma,1.6,Literature (cross-checked 2 sources),Median age at diagnosis: 1.6 years.,https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7711874/
+Hepatoblastoma,1.5,Literature (cross-checked 2 sources),Median age at diagnosis: 1.5 years.,https://academic.oup.com/oncolo/article/13/7/812/6397248
+Wilms Tumor,3.5,Literature review,Median age at diagnosis: 3.5 years.,https://pmc.ncbi.nlm.nih.gov/articles/PMC4728859/
+Ewing Sarcoma,15,Literature review,Median age at diagnosis: 15 years.,https://pmc.ncbi.nlm.nih.gov/articles/PMC10768101/
+Rhabdomyosarcoma,16,Literature (revised after verification 2026-06-17),Median age at diagnosis: 16 years.,https://ascopubs.org/doi/10.1200/JCO.2008.19.7483
+Acute Lymphoblastic Leukemia (ALL),18,SEER Stat Facts,Median age at diagnosis: 18 years.,https://seer.cancer.gov/statfacts/html/alyl.html
+Osteosarcoma,20,Literature (cross-checked; bimodal distribution),Median age at diagnosis: 20 years.,https://www.ncbi.nlm.nih.gov/books/NBK563177/
+Pleomorphic Xanthoastrocytoma (PXA),21.5,Literature (cross-checked 3 studies; range 19-21.5),Median age at diagnosis: 21.5 years.,https://pmc.ncbi.nlm.nih.gov/articles/PMC4400218/
+Fibrolamellar Carcinoma (FLC),22,Literature review,Median age at diagnosis: 22 years.,https://pmc.ncbi.nlm.nih.gov/articles/PMC3820672/
+Desmoplastic Small Round Cell Tumor (DSRCT),24.6,Literature review,Median age at diagnosis: 24.6 years.,https://www.sciencedirect.com/science/article/pii/S0007455118300547
+CIC-rearranged Sarcoma,27,National multicentre cohort,Median age at diagnosis: 27 years.,https://pmc.ncbi.nlm.nih.gov/articles/PMC10134374/
+Ovarian Sex Cord-Stromal Tumor (non-GCT),45,Sex cord-stromal tumor series,Median age at diagnosis: 45 years.,https://pmc.ncbi.nlm.nih.gov/articles/PMC4176297/
+Testis,33,SEER Stat Facts,Median age at diagnosis: 33 years.,https://seer.cancer.gov/statfacts/html/testis.html
+Synovial Sarcoma,35,Literature (revised after verification 2026-06-17),Median age at diagnosis: 35 years.,https://doi.org/10.1158/2767-9764.crc-25-0652
+Hodgkin Lymphoma,38,SEER Stat Facts,Median age at diagnosis: 38 years.,https://seer.cancer.gov/statfacts/html/hodg.html
+Malignant Peripheral Nerve Sheath Tumor (MPNST),38,Institutional cohort plus meta-cohort,Median age at diagnosis: 38 years.,https://pmc.ncbi.nlm.nih.gov/articles/PMC4237782/
+Burkitt Lymphoma,49,SEER adult cohort,Median age at diagnosis: 49 years.,https://acsjournals.onlinelibrary.wiley.com/doi/full/10.1002/cncr.28264
+Epitheloid Hemangioendothelioma (EHE),45,Literature (cross-checked; wide range 30-55),Median age at diagnosis: 45 years.,https://pmc.ncbi.nlm.nih.gov/articles/PMC4419652/
+Bones and Joints,48,SEER Stat Facts,Median age at diagnosis: 48 years.,https://seer.cancer.gov/statfacts/html/bones.html
+Adult-type Granulosa Cell Tumor of the Ovary,52,Literature,Median age at diagnosis: 52 years.,https://pubmed.ncbi.nlm.nih.gov/31519603/
+Cervix Uteri,50,SEER Stat Facts,Median age at diagnosis: 50 years.,https://seer.cancer.gov/statfacts/html/cervix.html
+Chondrosarcoma,50,User-verified (2026-06-17),Median age at diagnosis: 50 years.,https://tcr.amegroups.org/article/view/41253/html
+Thyroid,51,SEER Stat Facts,Median age at diagnosis: 51 years.,https://seer.cancer.gov/statfacts/html/thyro.html
+Solitary Fibrous Tumor,55,Literature (same paper as incidence source),Median age at diagnosis: 55 years.,https://pmc.ncbi.nlm.nih.gov/articles/PMC8230482/
+Nasopharynx,54.5,Literature (US-specific cohort),Median age at diagnosis: 54.5 years.,https://ascopost.com/news/april-2025/characteristics-of-nasopharyngeal-carcinoma-in-the-united-states/
+Adrenocortical Carcinoma,55,Literature (cross-checked 4 studies),Median age at diagnosis: 55 years.,https://academic.oup.com/jcem/article/103/9/3566/5041932
+Salivary Gland,55,Literature (ACS/SEER-based),Median age at diagnosis: 55 years.,https://www.cancer.org/cancer/types/salivary-gland-cancer/about/what-is-key-statistics.html
+Anaplastic Large Cell Lymphoma (ALCL),54,SEER ALK-positive ALCL cohort,Median age at diagnosis: 54 years.,https://www.sciencedirect.com/science/article/abs/pii/S2152265016308163
+Adenoid Cystic Carcinoma,57,User-verified (2026-06-17),Median age at diagnosis: 57 years.,https://pmc.ncbi.nlm.nih.gov/articles/PMC10779762/
+Low-Grade Appendiceal Mucinous Neoplasm (LAMN),58,Literature (cross-checked 3 studies; range 56-59),Median age at diagnosis: 58 years.,https://www.sciencedirect.com/science/article/pii/S2773160X25000042
+Liposarcoma (LIPO),59,"Literature (NCDB, all subtypes combined)",Median age at diagnosis: 59 years.,https://ascopubs.org/doi/10.1200/JCO.2023.41.16_suppl.e23535
+Chromophobe Renal Cell Carcinoma,59,Large ChRCC cohort,Median age at diagnosis: 59 years.,https://pmc.ncbi.nlm.nih.gov/articles/PMC6790280/
+Cutaneous T-Cell Lymphoma (Mycosis Fungoides/Sezary),60,Literature (revised after verification 2026-06-17),Median age at diagnosis: 60 years.,https://dermnetnz.org/topics/mycosis-fungoides
+Pancreatic Neuroendocrine Tumor (pNET),61,Literature (cross-checked 2 sources; range 59-61),Median age at diagnosis: 61 years.,https://pubmed.ncbi.nlm.nih.gov/27322698/
+Thymoma,61,SEER population-based cohort,Median age at diagnosis: 61 years.,https://pubmed.ncbi.nlm.nih.gov/42367547/
+Brain and Other Nervous System,61,SEER Stat Facts,Median age at diagnosis: 61 years.,https://seer.cancer.gov/statfacts/html/brain.html
+Myeloproliferative Neoplasm (MPN),62,Large MPN cohort,Median age at diagnosis: 62 years.,https://pubmed.ncbi.nlm.nih.gov/30824279/
+Peripheral T-Cell Lymphoma,62,Literature (large US multicenter cohort),Median age at diagnosis: 62 years.,https://www.annalsofoncology.org/article/S0923-7534(19)36785-7/fulltext
+Clear Cell Renal Cell Carcinoma,62,SEER registry,Median age at diagnosis: 62 years.,https://pubmed.ncbi.nlm.nih.gov/31309216/
+High-Grade Serous Ovarian Cancer (HGSOC),63,SEER Stat Facts,Median age at diagnosis: 63 years.,https://seer.cancer.gov/statfacts/html/ovary.html
+"Melanoma, Eye (Uveal)",63,Literature (same paper as incidence source),Median age at diagnosis: 63 years.,https://pmc.ncbi.nlm.nih.gov/articles/PMC11991740/
+Ovary,63,SEER Stat Facts,Median age at diagnosis: 63 years.,https://seer.cancer.gov/statfacts/html/ovary.html
+Soft Tissue including Heart,63,SEER Stat Facts,Median age at diagnosis: 63 years.,https://seer.cancer.gov/statfacts/html/soft.html
+Breast,64,SEER Stat Facts,Median age at diagnosis: 64 years.,https://seer.cancer.gov/statfacts/html/breast.html
+Follicular Lymphoma,64,SEER Stat Facts,Median age at diagnosis: 64 years.,https://seer.cancer.gov/statfacts/html/follicular.html
+Leiomyosarcoma (LMS),63,Literature (cross-checked 4 SEER-based studies; range 62-66),Median age at diagnosis: 63 years.,https://www.frontiersin.org/journals/oncology/articles/10.3389/fonc.2019.00346/full
+Papillary Renal Cell Carcinoma,64,SEER cohort,Median age at diagnosis: 64 years.,https://pmc.ncbi.nlm.nih.gov/articles/PMC10755762/
+Endometrial Carcinoma,64,SEER Stat Facts,Median age at diagnosis: 64 years.,https://seer.cancer.gov/statfacts/html/corp.html
+Glioblastoma (GBM),65,CBTRUS registry report,Median age at diagnosis: 65 years.,https://pmc.ncbi.nlm.nih.gov/articles/PMC8491279/
+Kidney and Renal Pelvis,65,SEER Stat Facts,Median age at diagnosis: 65 years.,https://seer.cancer.gov/statfacts/html/kidrp.html
+Oral Cavity and Pharynx,65,SEER Stat Facts,Median age at diagnosis: 65 years.,https://seer.cancer.gov/statfacts/html/oralcav.html
+Squamous Cell Carcinoma (SCC),65,Literature (head and neck SCC predominant in FHCC cohort),Median age at diagnosis: 65 years.,https://seer.cancer.gov/statfacts/html/oralcav.html
+Colon and Rectum,66,SEER Stat Facts,Median age at diagnosis: 66 years.,https://seer.cancer.gov/statfacts/html/colorect.html
+Intrahepatic Cholangiocarcinoma (ICC),66,Literature (cross-checked 2 SEER studies; range 65-67),Median age at diagnosis: 66 years.,https://jgo.amegroups.org/article/view/23268/html
+Small Intestine,66,SEER Stat Facts,Median age at diagnosis: 66 years.,https://seer.cancer.gov/statfacts/html/smint.html
+Chronic Myeloid Leukemia (CML),67,SEER Stat Facts,Median age at diagnosis: 67 years.,https://seer.cancer.gov/statfacts/html/cmyl.html
+Diffuse Large B-Cell Lymphoma (DLBCL),67,SEER Stat Facts,Median age at diagnosis: 67 years.,https://seer.cancer.gov/statfacts/html/dlbcl.html
+Melanoma of the Skin,67,SEER Stat Facts,Median age at diagnosis: 67 years.,https://seer.cancer.gov/statfacts/html/melan.html
+Pleomorphic Sarcoma,67,"Literature (SEER-based, soft-tissue subtype)",Median age at diagnosis: 67 years.,https://www.sciencedirect.com/science/article/abs/pii/S0022480421006107
+Liver and Intrahepatic Bile Duct,68,SEER Stat Facts,Median age at diagnosis: 68 years.,https://seer.cancer.gov/statfacts/html/livibd.html
+Mantle Cell Lymphoma,65,Literature (cross-checked 3 sources; range 60-70),Median age at diagnosis: 65 years.,https://www.ncbi.nlm.nih.gov/books/NBK536985/
+Prostate,68,SEER Stat Facts,Median age at diagnosis: 68 years.,https://seer.cancer.gov/statfacts/html/prost.html
+Stomach,68,SEER Stat Facts,Median age at diagnosis: 68 years.,https://seer.cancer.gov/statfacts/html/stomach.html
+Uterine Carcinosarcoma,68,SEER registry,Median age at diagnosis: 68 years.,https://pubmed.ncbi.nlm.nih.gov/36049188/
+Esophagus,69,SEER Stat Facts,Median age at diagnosis: 69 years.,https://seer.cancer.gov/statfacts/html/esoph.html
+Multiple Myeloma,69,SEER Stat Facts,Median age at diagnosis: 69 years.,https://seer.cancer.gov/statfacts/html/mulmy.html
+Acute Myeloid Leukemia (AML),70,SEER Stat Facts,Median age at diagnosis: 70 years.,https://seer.cancer.gov/statfacts/html/amyl.html
+Chronic Lymphocytic Leukemia (CLL),71,SEER Stat Facts,Median age at diagnosis: 71 years.,https://seer.cancer.gov/statfacts/html/clyl.html
+Lung and Bronchus,71,SEER Stat Facts,Median age at diagnosis: 71 years.,https://seer.cancer.gov/statfacts/html/lungb.html
+Pancreas,71,SEER Stat Facts,Median age at diagnosis: 71 years.,https://seer.cancer.gov/statfacts/html/pancreas.html
+Gallbladder and Other Biliary,73,US digestive disease burden / SEER-based summary,Median age at diagnosis: 73 years.,https://www.niddk.nih.gov/about-niddk/strategic-plans-reports/burden-of-digestive-diseases-in-united-states/cancer-gallbladder
+Mesothelioma,72,Literature review,Median age at diagnosis: 72 years.,https://pmc.ncbi.nlm.nih.gov/articles/PMC8264689/
+Myoepithelial Carcinoma,72,Literature (same paper as incidence source),Median age at diagnosis: 72 years.,https://tcr.amegroups.org/article/view/13158/html
+Urinary Bladder,73,SEER Stat Facts,Median age at diagnosis: 73 years.,https://seer.cancer.gov/statfacts/html/urinb.html
+Myelodysplastic Syndrome (MDS),76,SEER population-based cohort,Median age at diagnosis: 76 years.,https://acsjournals.onlinelibrary.wiley.com/doi/full/10.1002/cncr.22570
+Pheochromocytoma and Paraganglioma,50,Systematic review,Median age at diagnosis: 50 years.,https://pmc.ncbi.nlm.nih.gov/articles/PMC9334688/
