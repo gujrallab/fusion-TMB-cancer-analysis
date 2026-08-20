@@ -31,11 +31,6 @@ Install required packages inside R:
 install.packages(c("ggplot2", "ggrepel", "ggsignif", "dplyr", "tidyr", "scales"))
 ```
 
-On the Fred Hutch HPC cluster, load R before running any Rscript:
-
-```bash
-module load R/4.4.2-gfbf-2024a
-```
 
 ---
 
