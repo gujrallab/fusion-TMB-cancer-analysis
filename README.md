@@ -1,8 +1,8 @@
-# Oncogenic Fusion Density and Mutational Burden Across Cancer Types
+# Cancer incidence encodes oncogenic mechanism across human cancers
 
 Reproducibility code for the manuscript:
 
-> **Oncogenic Fusion Density and Mutational Burden Across Cancer Types**
+> **Cancer incidence encodes oncogenic mechanism across human cancers**
 
 This directory contains all scripts needed to reproduce the main and
 supplementary figures. Run each module in the order shown; earlier modules
